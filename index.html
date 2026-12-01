@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Djulia Delfino · Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Luxurious+Script&family=Anton&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confiante, calorosa e profissional — portfólio de designer de identidade visual
+   IDEA: o site se comporta como uma peça da própria marca: campos de cor chapados, flores e brilhos da identidade
+   PICTURE: no destaque, o TCC Desfoque montado como cena — jornal folheando, site no navegador e feed no celular
+   COLOUR and TYPE: verde-escuro, oliva, creme, vermelho e vinho da marca; Malinton nos títulos, Luxurious Script de acento, Montserrat no texto
+   LAYOUT: faixas de cor de ponta a ponta — destaque, projetos com filtro, sobre mim, contato */
+@font-face{font-family:"Malinton";src:url(assets/malinton.woff) format("woff");font-weight:900;font-display:swap}
+:root{color-scheme:light;
+  --green:#274021;--olive:#626C3A;--cream:#F2EDD4;--paper:#FAF7EA;--red:#9C1A17;--wine:#6B1415;--wine2:#3C1114;--ink:#1f2a1b;
+  --display:"Malinton","Montserrat",system-ui,sans-serif;--script:"Luxurious Script",cursive;--body:"Montserrat",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:900;line-height:1.05;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto}
+.band{position:relative;padding:clamp(56px,8vw,112px) max(5vw,18px);overflow:clip}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.chip:focus-visible,.card:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn.red{background:var(--red);color:var(--cream)}
+.btn.line{border-color:currentColor}
+.btn.cream{background:var(--cream);color:var(--green)}
+.fl{display:block;background:currentColor;-webkit-mask:url(assets/flower.png) center/contain no-repeat;mask:url(assets/flower.png) center/contain no-repeat;aspect-ratio:800/782}
+.spark{display:block;fill:currentColor}
+.deco{position:absolute;pointer-events:none}
+.spin{animation:spin 60s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+
+/* NAV */
+body>nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--cream) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #27402122}
+body>nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);max-width:none}
+body>nav .logo img{height:25px;width:auto;display:block}
+body>nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+body>nav .links a{flex:none;padding:10px 12px;font-weight:600;font-size:15px;text-decoration:none;color:var(--green);border-radius:8px}
+body>nav .links a:hover{background:#26402114}
+body>nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+
+/* DESTAQUE */
+#destaque{background:var(--olive);color:var(--cream);padding-top:clamp(40px,6vw,80px)}
+#destaque .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:14px;background:#27402166;padding:8px 14px;border-radius:999px}
+.kicker svg{width:14px;height:14px;color:var(--cream)}
+#destaque h1{white-space:nowrap;font-family:var(--display);font-size:clamp(56px,8.2vw,118px);margin:22px 0 0;letter-spacing:-.01em}
+#destaque .script{font-family:var(--script);font-size:clamp(34px,4.4vw,56px);line-height:1;margin:4px 0 22px;color:#fff6d8}
+#destaque p{max-width:46ch;margin:0 0 22px;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;padding:0;list-style:none}
+.tags li{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1.5px solid #f2edd480}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ph-note{font-size:13px;opacity:.75;margin-top:18px}
+
+.stage{position:relative;aspect-ratio:1/.86;min-height:360px;perspective:1600px}
+.browser{position:absolute;top:2%;right:0;width:80%;height:64%;background:#1d1b1a;border-radius:12px;box-shadow:0 30px 60px -20px #0008;overflow:hidden;transform:rotate(1.5deg)}
+.browser .bar{height:30px;background:#2b2826;display:flex;align-items:center;gap:6px;padding:0 12px}
+.browser .bar i{width:9px;height:9px;border-radius:50%;background:#5a5350}
+.browser .bar span{margin-left:10px;flex:1;height:16px;border-radius:8px;background:#3a3633;font:500 10px/16px var(--body);color:#a59d97;padding-left:10px}
+.browser .vp{position:absolute;inset:30px 0 0;overflow:hidden}
+.scroller{animation:scroll 14s ease-in-out infinite alternate;padding:9% 9%}
+@keyframes scroll{0%,12%{transform:translateY(0)}88%,100%{transform:translateY(-48%)}}
+.scroller .mast{font:400 clamp(30px,5.4vw,70px)/.9 Anton,sans-serif;color:#efe9df;letter-spacing:.01em}
+.scroller .tag{font-size:clamp(9px,1vw,13px);color:#c9bfb5;margin:8px 0 16px}
+.scroller .row{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin-bottom:10px}
+.blk{border-radius:4px;background:#3a3532}
+.blk.img{aspect-ratio:4/3;background:linear-gradient(135deg,#4a3f3a,#2a2523);filter:blur(.4px)}
+.lines{background:repeating-linear-gradient(#5b544f 0 3px,transparent 3px 9px);min-height:60px;opacity:.8}
+
+.paper{position:absolute;left:3%;bottom:4%;width:48%;aspect-ratio:25.79/28.79;transform:rotate(-7deg);transform-style:preserve-3d;z-index:2}
+.sheet{position:absolute;inset:0;background:var(--paper);border-radius:3px;padding:9% 8%;box-shadow:0 24px 50px -16px #0009;color:#1d1b1a;overflow:hidden}
+.sheet .m{font:400 clamp(20px,3.4vw,44px)/.9 Anton,sans-serif;text-align:center;border-bottom:2px solid #1d1b1a;padding-bottom:5%}
+.sheet .d{font-size:clamp(6px,.7vw,9px);display:flex;justify-content:space-between;border-bottom:1px solid #1d1b1a;padding:3% 0;margin-bottom:6%}
+.sheet .h{height:7%;background:#1d1b1a;border-radius:2px;margin-bottom:3%;width:88%}
+.sheet .h.s{width:62%}
+.sheet .pic{height:26%;background:linear-gradient(120deg,#9b938a,#4d4642);margin:6% 0;filter:blur(1.5px)}
+.sheet .cols{display:grid;grid-template-columns:1fr 1fr;gap:6%;height:30%}
+.sheet .cols div{background:repeating-linear-gradient(#bdb5aa 0 2px,transparent 2px 7px)}
+.leaf{transform-origin:left center;animation:flip 7s ease-in-out infinite;backface-visibility:hidden}
+.leaf .m{color:var(--red)}
+@keyframes flip{0%,45%{transform:rotateY(0)}70%,92%{transform:rotateY(-178deg)}100%{transform:rotateY(-360deg)}}
+
+.phone{position:absolute;right:3%;bottom:0;width:27%;aspect-ratio:9/19;background:#111;border-radius:22px;padding:4%;box-shadow:0 26px 50px -18px #000a;transform:rotate(6deg);z-index:3}
+.phone .scr{height:100%;border-radius:16px;background:#fff;overflow:hidden;padding:12% 6% 0}
+.phone .pf{display:flex;align-items:center;gap:6%;margin-bottom:10%}
+.phone .pf i{width:28%;aspect-ratio:1;border-radius:50%;background:#1d1b1a;border:2px solid var(--red)}
+.phone .pf span{flex:1;height:6px;border-radius:3px;background:#ccc;box-shadow:0 10px 0 #e3e3e3}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.grid9 b{aspect-ratio:4/5;background:#1d1b1a}
+.grid9 b:nth-child(3n+2){background:#e9e2d4}.grid9 b:nth-child(4n){background:var(--red)}
+
+/* PROJETOS */
+#projetos{background:var(--cream)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:32px}
+.head h2{font-family:var(--display);font-size:clamp(44px,6vw,80px);color:var(--green)}
+.head p{max-width:44ch;margin:0;color:#3d4a36}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-bottom:24px;scrollbar-width:thin}
+.chip{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--green);background:transparent;color:var(--green);font:600 14px var(--body);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--green);color:var(--cream)}
+.chip span{opacity:.6;margin-left:6px;font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(16px,2vw,28px)}
+.card{all:unset;box-sizing:border-box;display:flex;flex-direction:column;cursor:pointer;border-radius:16px;background:var(--paper);overflow:hidden;box-shadow:0 1px 0 #27402122;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px #27402166}
+.card[hidden]{display:none}
+.thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--green)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .txt{padding:18px 20px 22px}
+.card .cat{font-size:12px;font-weight:600;color:var(--red);margin-bottom:4px}
+.card h3{font-size:19px;line-height:1.25;font-weight:700;color:var(--green)}
+.card p{margin:6px 0 0;font-size:14.5px;color:#4a5542;line-height:1.5}
+.ph{position:absolute;inset:0;display:grid;place-items:center}
+.ph-news{background:#d9d2c2}.ph-news .mini{width:46%;aspect-ratio:.72;background:var(--paper);box-shadow:0 12px 26px -10px #0007;padding:7%;transform:rotate(-4deg)}
+.ph-news .mini b{display:block;font:400 clamp(16px,2.4vw,26px)/1 Anton,sans-serif;text-align:center;border-bottom:2px solid #1d1b1a;padding-bottom:6%;margin-bottom:8%}
+.ph-news .mini i{display:block;height:58%;background:repeating-linear-gradient(#bdb5aa 0 2px,transparent 2px 7px)}
+.ph-web{background:#1d1b1a;color:#efe9df;font:400 clamp(30px,4vw,48px) Anton,sans-serif}
+.ph-ig{background:#e9e2d4}.ph-ig .grid9{width:36%}
+.ph-empty{background:var(--olive);color:var(--cream);text-align:center;font-weight:600;font-size:14px}
+.ph-empty .fl{width:64px;margin:0 auto 10px;opacity:.6}
+.ph-empty.w{background:var(--wine)}
+.mark{font-size:13px;color:#5a6450;margin-top:20px}
+
+/* SOBRE */
+#sobre{background:var(--green);color:var(--cream)}
+#sobre .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start;position:relative;z-index:1}
+.portrait{position:relative;max-width:500px;padding:15% 8% 9% 15%;box-sizing:border-box}
+.portrait .fl{position:absolute;width:60%;left:0;top:0;color:var(--olive);z-index:0}
+.portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:220px 220px 20px 20px;border:6px solid var(--cream)}
+.portrait .stamp{position:absolute;right:0;bottom:0;width:31%;aspect-ratio:1;object-fit:contain;border:0;background:var(--cream);border-radius:50%;padding:3.5%;rotate:-10deg}
+#sobre h2{font-family:var(--display);font-size:clamp(44px,6vw,78px)}
+#sobre .script{font-family:var(--script);font-size:clamp(34px,4vw,52px);color:#e9b9a6;line-height:1;margin:6px 0 20px}
+.lead{font-size:18px;max-width:58ch;margin:0 0 32px}
+.blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px;margin-bottom:36px}
+.blocks h3{font-size:15px;font-weight:700;color:#e9b9a6;margin-bottom:10px;letter-spacing:.02em}
+.blocks p{margin:0;font-size:15px}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:12px;font-size:15px;padding:6px 0;border-bottom:1px solid #f2edd426}
+.steps li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:var(--olive);display:grid;place-items:center;font-size:12px;font-weight:700}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.pills li{font-size:14px;font-weight:500;padding:7px 14px;border-radius:999px;background:#f2edd418;border:1px solid #f2edd433}
+.files{display:flex;flex-wrap:wrap;gap:12px;padding-top:28px;border-top:1px solid #f2edd433}
+.files .btn svg{width:18px;height:18px}
+
+/* CONTATO */
+#contato{background:var(--wine);color:var(--cream)}
+#contato .wrap{position:relative;z-index:1}
+#contato h2{font-family:var(--display);font-size:clamp(44px,6vw,80px);max-width:16ch}
+#contato .sub{font-size:18px;max-width:52ch;margin:18px 0 40px}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.path{background:var(--cream);color:var(--green);border-radius:20px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:12px}
+.path .who{font-size:13px;font-weight:700;color:var(--red)}
+.path h3{font-size:clamp(22px,2.2vw,28px);line-height:1.2;font-weight:700}
+.path p{margin:0 0 8px;color:#3d4a36}
+.path .ctas{margin-top:auto}
+.path .btn.line{color:var(--green)}
+.social{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-top:36px;font-size:15px}
+.social a{font-weight:600;text-underline-offset:4px}
+footer{background:var(--wine2);color:#f2edd4cc;padding:28px max(5vw,18px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer img{height:23px;width:auto}
+
+/* CASE */
+.case{position:fixed;inset:0;z-index:50;background:var(--bg);color:var(--ink);overflow-y:auto;display:none;font-family:var(--bf,var(--body))}
+.case.open{display:block;animation:up .35s ease}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.case .top{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px max(5vw,18px);background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);z-index:2;font:600 14px var(--body)}
+.case .top span{opacity:.75}
+.case .x{all:unset;cursor:pointer;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ac);color:var(--bg);font-family:var(--body);font-weight:600;font-size:14px;display:inline-flex;align-items:center}
+.case .x:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.case .hero{position:relative;aspect-ratio:21/9;max-height:62vh;width:100%;overflow:hidden;background:var(--green)}
+.case .hero img{width:100%;height:100%;object-fit:cover;display:block;margin:0 auto}
+.case .body{max-width:1040px;margin:0 auto;padding:clamp(32px,5vw,64px) max(5vw,18px) 80px}
+.case h2.plain{font-family:var(--hf,var(--body));font-weight:var(--hw,700);letter-spacing:var(--ls,-.02em)}
+.case h2{font-family:var(--hf,var(--display));font-weight:var(--hw,900);letter-spacing:var(--ls,0);font-size:clamp(40px,6vw,76px);color:var(--ink)}
+.case .band2{position:relative;overflow:hidden}
+.case .band2 .fl{position:absolute;width:min(240px,40vw);right:3%;top:2%;color:var(--ac);opacity:.18}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0 40px;padding:20px 0;border-block:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.meta dt{font-size:12px;font-weight:700;color:var(--ac)}.meta dd{margin:2px 0 0;font-weight:500}
+.sec{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;margin-bottom:36px}
+.sec h3{font:var(--hw,700) 20px/1.2 var(--hf,var(--body));color:var(--ac);letter-spacing:var(--ls,0)}
+.sec p{margin:0;max-width:62ch}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.gal div{aspect-ratio:4/3;border-radius:12px;background:color-mix(in srgb,var(--ink) 9%,var(--bg));display:grid;place-items:center;color:var(--ink);opacity:.85;font-size:14px;font-weight:600;text-align:center;padding:12px}
+.gal div:first-child{grid-column:1/-1;aspect-ratio:16/7}
+
+
+/* MOTION + NEW PIECES */
+.js .rv{opacity:0;translate:0 40px;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;translate:0 0}
+.ch{display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*55ms + .1s)}
+@keyframes rise{from{opacity:0;transform:translateY(70%) rotate(10deg)}}
+.intro{animation:fadeup .9s both;animation-delay:var(--d,.5s)}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}}
+@keyframes pop{from{opacity:0;scale:.8}}
+@keyframes float{50%{translate:0 -12px}}
+.stage{transition:transform .5s ease-out}
+.browser{animation:pop 1s .25s both,float 7s 1.4s ease-in-out infinite}
+.paper{animation:pop 1s .45s both,float 6s 1.6s ease-in-out infinite}
+.phone{animation:pop 1s .65s both,float 5.5s 1.8s ease-in-out infinite}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.8s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:1.2s}
+@keyframes tw{50%{scale:.45;opacity:.35}}
+
+.marquee{background:var(--green);color:var(--cream);overflow:hidden;padding:20px 0}
+.marquee .track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marquee span{font:900 clamp(26px,3.4vw,46px)/1 var(--display);padding-right:32px;display:flex;align-items:center;gap:32px;white-space:nowrap}
+.marquee svg{width:24px;height:24px;color:#e9b9a6;flex:none}
+.marquee.red{background:var(--red)}
+.marquee.red .track{animation-direction:reverse}
+.marquee.red svg{color:var(--cream)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.areas{position:sticky;top:66px;z-index:5;display:flex;gap:4px;overflow-x:auto;padding:6px;margin:0 0 24px;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);border-radius:999px;border:1px solid #27402122;box-shadow:0 10px 30px -18px #27402155;scrollbar-width:none;width:max-content;max-width:100%}
+.areas::-webkit-scrollbar{display:none}
+.areas a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;color:var(--green);transition:background .35s,color .35s}
+.areas a b{font-size:12px;opacity:.55}
+.areas a.on{background:var(--green);color:var(--cream)}
+.areas a:hover:not(.on){background:#2740211a}
+
+.group{padding:clamp(32px,5vw,64px) 0;border-top:1.5px solid #27402126;scroll-margin-top:140px}
+.ghead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr);gap:12px 40px;align-items:end;margin-bottom:28px}
+.gcount{font-size:13px;font-weight:700;color:var(--red);margin-bottom:6px}
+.gtitle{font-family:var(--display);font-size:clamp(38px,5.2vw,68px);color:var(--green);display:flex;align-items:center;gap:.25em}
+.gtitle .fl{width:.62em;color:var(--red);flex:none;animation:spin 18s linear infinite}
+.ghead p{margin:0;color:#3d4a36;max-width:46ch}
+.gcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.gcards .thumb{aspect-ratio:16/10}
+.gcards.one .card{grid-column:1/-1;flex-direction:row}
+.gcards.one .thumb{flex:1.5}
+.gcards.one .txt{flex:1;align-self:center;padding:clamp(24px,3.5vw,52px)}
+.gcards.one h3{font-size:clamp(24px,2.4vw,32px)}
+.card .txt{position:relative}
+.card .more{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:14px;color:var(--red)}
+.card .more svg{width:18px;height:18px;transition:translate .3s}
+.card:hover .more svg{translate:6px 0}
+.thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,#0006);opacity:0;transition:opacity .4s}
+.card:hover .thumb::after{opacity:1}
+.go{position:absolute;right:18px;bottom:18px;z-index:1;width:68px;height:68px;border-radius:50%;background:var(--red);color:var(--cream);display:grid;place-items:center;scale:0;rotate:-90deg;transition:scale .4s cubic-bezier(.3,1.5,.5,1),rotate .4s}
+.go svg{width:28px;height:28px}
+.card:hover .go,.card:focus-visible .go{scale:1;rotate:0deg}
+.ph-news{perspective:1100px}
+.ph-news .mini{position:absolute;left:30%;top:9%;width:40%;transform:none}
+.ph-news .wrapm{position:absolute;inset:0;transform:rotate(-4deg)}
+.ph-news .leaf2{transform-origin:left center;animation:flip 7s ease-in-out infinite;backface-visibility:hidden}
+.ph-news .leaf2 b{color:var(--red)}
+
+.case.open .hero img{animation:kb 14s ease-out both}
+@keyframes kb{from{scale:1.15}}
+.case.open .body>*{animation:fadeup .7s both}
+.case.open .body>*:nth-child(2){animation-delay:.08s}.case.open .body>*:nth-child(3){animation-delay:.16s}.case.open .body>*:nth-child(n+4){animation-delay:.24s}
+.next{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;margin-top:56px;padding:clamp(28px,4vw,48px);border-radius:20px;background:var(--nbg);color:var(--nink);font-family:var(--body);transition:transform .3s}
+.next:hover{transform:translateY(-4px)}
+.next:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.next span{font-size:13px;font-weight:700;opacity:.8;display:block;margin-bottom:6px}
+.next strong{font-size:clamp(24px,3vw,40px);line-height:1.1;display:block}
+.next svg{width:40px;height:40px;flex:none;transition:translate .3s}
+.next:hover svg{translate:8px 0}
+
+/* THUMBS sem cortes inesperados */
+.gcards .thumb{aspect-ratio:16/9}
+.case .hero{aspect-ratio:auto;max-height:none;background:color-mix(in srgb,var(--ink) 8%,var(--bg))}
+.case .hero img{height:auto;max-height:80vh;object-fit:contain}
+.case .hero .ph{position:relative;aspect-ratio:16/7}
+
+/* AJUSTES */
+.cfg{position:relative}
+.cfg-b{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--green);color:var(--green);font:600 14px var(--body)}
+.cfg-b svg{width:18px;height:18px}
+.cfg-b:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.cfg-p{position:absolute;right:0;top:calc(100% + 10px);width:min(330px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border-radius:18px;padding:18px;box-shadow:0 24px 60px -20px #0006;border:1px solid #27402122;display:grid;gap:16px;z-index:30}
+.cfg-p[hidden]{display:none}
+.cfg-g>span{display:block;font-size:12px;font-weight:700;color:var(--red);margin-bottom:8px}
+.seg{display:flex;gap:4px;background:#27402112;padding:4px;border-radius:999px}
+.seg button{all:unset;box-sizing:border-box;cursor:pointer;flex:1;text-align:center;min-height:38px;border-radius:999px;font:600 13px var(--body);padding:0 8px;color:var(--green)}
+.seg button[aria-pressed=true]{background:var(--green);color:var(--cream)}
+.seg button:focus-visible,.cfg-r:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.cfg-r{all:unset;cursor:pointer;font:600 13px var(--body);color:var(--ink);text-decoration:underline;text-underline-offset:3px;justify-self:start;min-height:32px}
+:root[data-size=s] body{zoom:.92}:root[data-size=l] body{zoom:1.1}:root[data-size=xl] body{zoom:1.22}
+:root[data-fx=off] *,:root[data-fx=off] *::before,:root[data-fx=off] *::after{animation:none!important;transition:none!important}
+:root[data-fx=off]{scroll-behavior:auto}
+:root[data-fx=off] .js .rv,:root[data-fx=off].js .rv{opacity:1;translate:none}
+
+/* HERO com imagens reais */
+.sheet.img{padding:0;background:#eee}
+.sheet.img img{width:100%;height:100%;object-fit:cover;display:block}
+.scroller .mast{display:flex;align-items:center;gap:.18em}
+.scroller .mast img{width:.8em;height:.8em}
+.scroller .cta{display:inline-block;background:#AF231C;color:#F0EEE9;font:600 clamp(8px,.9vw,12px) var(--body);padding:.6em 1.2em;border-radius:3px;margin-bottom:14px}
+.scroller .shot{border-radius:4px;overflow:hidden;aspect-ratio:16/9;margin-bottom:10px}
+.scroller .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.grid9 b{background-size:cover;background-position:center}
+
+/* SOBRE: trajetoria */
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px;margin:0 0 36px;padding-top:28px;border-top:1px solid #f2edd433}
+.tl h4{margin:0 0 10px;font-size:15px;font-weight:700;color:#e9b9a6}
+.tl ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.tl li{font-size:15px;line-height:1.45}
+.tl li b{display:block;font-weight:600}
+.tl li span{font-size:13px;opacity:.75}
+.lv{font-size:11px;opacity:.7;margin-left:4px}
+
+/* DESFOQUE */
+.dqv{--k:#212322;--r:#AF231C;--y:#CF7F00;--c:#F0EEE9;position:fixed;inset:0;z-index:60;background:var(--k);color:var(--c);overflow-y:auto;display:none;font:16px/1.6 "Work Sans",var(--body)}
+.dqv.open{display:block;animation:up .4s ease}
+.dqv h2,.dqv h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.005em;line-height:1}
+.dq-top{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:16px;padding:12px max(5vw,18px);background:color-mix(in srgb,var(--k) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #f0eee922}
+.dq-top .brand{display:flex;align-items:center;gap:8px;font:400 24px Anton,sans-serif;text-decoration:none;color:var(--c)}
+.dq-top .brand img{width:26px;height:26px}
+.dq-nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.dq-nav a{flex:none;padding:10px 12px;font-weight:500;font-size:14px;text-decoration:none;color:var(--c);opacity:.8;border-radius:6px}
+.dq-nav a:hover{opacity:1;background:#f0eee914}
+.dq-x{all:unset;cursor:pointer;flex:none;min-height:42px;padding:0 16px;border-radius:999px;background:var(--r);color:var(--c);font:600 14px var(--body);display:inline-flex;align-items:center}
+.dq-x:focus-visible,.dqv a:focus-visible,.dqv button:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.dq-s{padding:clamp(56px,8vw,110px) max(5vw,18px);position:relative;overflow:clip;scroll-margin-top:66px}
+.dq-in{max-width:1180px;margin:0 auto}
+.dq-light{background:var(--c);color:var(--k)}
+.dq-red{background:var(--r);color:var(--c)}
+.dq-k{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--y);margin:0 0 14px}
+.dq-hero .dq-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dq-logo{font-size:clamp(72px,12vw,170px)!important;margin:0;animation:blurin 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes blurin{0%{filter:blur(18px);opacity:0;letter-spacing:.08em}60%{filter:blur(4px)}100%{filter:blur(0);opacity:1}}
+.dq-tag{font-style:italic;font-size:clamp(18px,2vw,24px);margin:6px 0 22px;color:#d8d4cc}
+.dq-lead{font-size:17px;max-width:52ch;margin:0 0 24px}
+.dq-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.dq-chips li{font-size:13px;font-weight:500;padding:6px 12px;border:1px solid #f0eee955;border-radius:3px}
+.dq-cover{position:relative;perspective:1400px}
+.dq-cover img{width:100%;border-radius:2px;box-shadow:0 40px 80px -30px #000;transform:rotateY(-14deg) rotate(2deg);transition:transform .8s}
+.dq-cover:hover img{transform:none}
+.dq-cover::before{content:"";position:absolute;inset:-6% -8% auto auto;width:46%;aspect-ratio:1;background:var(--r);border-radius:50%;filter:blur(60px);opacity:.45}
+.dq-stats .dq-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.dq-n{font:400 clamp(48px,6vw,84px)/1 Anton,sans-serif}
+.dq-stats p{margin:8px 0 4px;font-size:15px}
+.dq-src{font-size:12px;opacity:.75}
+.dq-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.dq-h{font-size:clamp(40px,5.4vw,76px)!important;margin:0 0 20px}
+.dq-h em{font-style:normal;color:var(--r)}
+.dq-light .dq-h em{color:var(--r)}
+.dq-quote{font-size:clamp(19px,1.9vw,24px);line-height:1.45;font-style:italic;border-left:5px solid var(--r);padding-left:20px;margin:0 0 24px}
+.dq-list{margin:0;padding:0;list-style:none;counter-reset:q}
+.dq-list li{counter-increment:q;display:flex;gap:14px;padding:12px 0;border-bottom:1px solid currentColor;border-color:color-mix(in srgb,currentColor 20%,transparent)}
+.dq-list li::before{content:counter(q);font:400 22px/1 Anton,sans-serif;color:var(--r);min-width:22px}
+.blurword{display:inline-block;animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{0%,100%{filter:blur(0)}50%{filter:blur(5px)}}
+.dq-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.dq-pills span{background:var(--r);color:var(--c);font-size:13px;font-weight:600;padding:7px 14px;border-radius:3px}
+.dq-fig{margin:0}
+.dq-fig img{width:100%;border-radius:4px;box-shadow:0 30px 60px -30px #000a}
+.dq-fig figcaption{font-size:13px;opacity:.75;margin-top:10px}
+.dq-dd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.dq-dd>div{background:#f0eee90d;border:1px solid #f0eee922;border-radius:6px;padding:20px}
+.dq-light .dq-dd>div{background:#2123220a;border-color:#21232222}
+.dq-dd h3{font-size:26px;margin:0 0 10px;color:var(--r)}
+.dq-dd ul{margin:0;padding-left:18px;font-size:14.5px}
+.dq-sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+.dq-sw div{border-radius:4px;padding:52px 12px 12px;font-size:13px;font-weight:600;border:1px solid #21232222}
+.dq-sw small{display:block;font-weight:400;opacity:.8}
+.dq-type{display:grid;gap:14px}
+.dq-type div{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid #21232222;padding-bottom:12px}
+.dq-type b{font-size:34px;min-width:5.5em;font-weight:400}
+.dq-type span{font-size:14px;opacity:.8}
+
+.book{display:grid;gap:18px;margin-top:28px}
+.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;max-width:1000px;width:100%;margin:0 auto;aspect-ratio:3200/1786;perspective:2200px;filter:drop-shadow(0 30px 40px #0005)}
+.spread .pg{position:relative;background:#e9e6df;overflow:hidden}
+.spread .pg img{width:100%;height:100%;object-fit:contain;display:block}
+.spread .pg.l{transform-origin:right center}
+.spread .pg.r{transform-origin:left center}
+.spread .pg:empty{background:transparent}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:40px;translate:-50% 0;background:linear-gradient(90deg,transparent,#0003,transparent);pointer-events:none}
+.spread.solo::after{display:none}
+.spread.go-n .pg.r{animation:turnN .55s ease-in}
+.spread.go-p .pg.l{animation:turnP .55s ease-in}
+@keyframes turnN{from{transform:rotateY(70deg);opacity:.2}}
+@keyframes turnP{from{transform:rotateY(-70deg);opacity:.2}}
+.bk-ctl{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.bk-ctl button{all:unset;cursor:pointer;min-height:44px;padding:0 20px;border-radius:999px;background:var(--k);color:var(--c);font:600 14px var(--body)}
+.bk-ctl button:disabled{opacity:.35;cursor:default}
+.bk-ctl output{font-weight:600;font-size:14px;min-width:12ch;text-align:center}
+.bk-th{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 10px;scroll-snap-type:x mandatory}
+.bk-th button{all:unset;cursor:pointer;flex:none;width:58px;aspect-ratio:1600/1786;scroll-snap-align:center;border:2px solid transparent;border-radius:2px;opacity:.6;transition:opacity .2s}
+.bk-th button[aria-current=true]{border-color:var(--r);opacity:1}
+.bk-th img{width:100%;height:100%;object-fit:cover;display:block}
+.dq-mv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:36px}
+.dq-mv div{border-top:4px solid var(--r);padding-top:10px;font-size:14px}
+.dq-mv b{display:block;font:400 22px Anton,sans-serif}
+.browserx{background:#2b2826;border-radius:10px;padding:30px 0 0;position:relative;box-shadow:0 30px 70px -30px #000}
+.browserx::before{content:"";position:absolute;left:14px;top:11px;width:9px;height:9px;border-radius:50%;background:#5a5350;box-shadow:15px 0 #5a5350,30px 0 #5a5350}
+.browserx img{width:100%;display:block;border-radius:0 0 10px 10px}
+.dq-btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:3px;background:var(--r);color:var(--c);font:600 15px var(--body);text-decoration:none;margin-top:12px}
+.dq-val{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0}
+.dq-val div{background:var(--k);color:var(--c);border-radius:6px;padding:22px}
+.dq-val .dq-n{font-size:clamp(40px,4.4vw,60px);color:var(--c)}
+.dq-val p{margin:6px 0 0;font-size:14px}
+.dq-team{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.dq-team span{padding:8px 14px;border-radius:999px;border:1px solid #f0eee944;font-size:14px}
+.dq-team span.me{background:var(--r);border-color:var(--r);font-weight:600}
+.dq-next{margin-top:0;border-radius:0;padding:clamp(36px,5vw,64px) max(5vw,18px)}
+.card.tcc{grid-column:1/-1;flex-direction:row;background:#212322;color:#F0EEE9}
+.card.tcc .thumb{flex:1.2;aspect-ratio:auto;min-height:420px;background:#2c2e2d}
+.card.tcc .txt{flex:1;align-self:center;padding:clamp(26px,4vw,56px)}
+.card.tcc h3{font:400 clamp(48px,6vw,84px)/1 Anton,sans-serif;color:#F0EEE9}
+.card.tcc p{color:#d8d4cc;font-size:16px}
+.card.tcc .tk{font-size:13px;font-weight:600;color:#CF7F00;margin-bottom:8px}
+.card.tcc .more{color:#F0EEE9;background:#AF231C;padding:12px 20px;border-radius:3px;margin-top:22px}
+.card.tcc .go{background:#AF231C}
+.tcc-a{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:0;list-style:none}
+.tcc-a li{font-size:12.5px;font-weight:500;padding:5px 10px;border:1px solid #f0eee955;border-radius:3px}
+.ph-news .mini{position:absolute;left:50%;top:50%;width:auto;height:84%;aspect-ratio:25.79/28.79;translate:-50% -50%;object-fit:cover;box-shadow:0 18px 30px -12px #000a;padding:0}
+.card.tcc .ph-news .mini{height:78%}
+@media(max-width:700px){.card.tcc{flex-direction:column}.card.tcc .thumb{min-height:320px}}
+
+.browser .vp .sitep{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.phone .scr{padding:0;background:#111}
+.phone .scr img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.phone{aspect-ratio:369/800;padding:3%;border-radius:24px}
+.feed4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:86%}
+.feed4 img{width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 10px 20px -10px #0008}
+.feed4 img:nth-child(odd){translate:0 -8%}
+.dq-car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:28px}
+.dq-car figure{flex:0 0 min(78%,620px);scroll-snap-align:start;margin:0}
+.dq-car img{width:100%;border-radius:4px;box-shadow:0 20px 40px -24px #0007;display:block}
+.dq-car figcaption{font-size:13px;margin-top:8px;opacity:.75}
+.dq-carc{display:flex;gap:10px;margin-top:6px}
+.dq-carc button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;background:var(--k);color:var(--c);display:grid;place-items:center;font-size:18px}
+.dq-ig{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:28px;align-items:center;margin-top:36px}
+.dq-ph{background:#111;border-radius:30px;padding:8px;box-shadow:0 30px 60px -24px #000c;max-width:280px}
+.dq-ph img{width:100%;border-radius:22px;display:block}
+.dq-feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dq-feed img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .3s}
+.dq-feed img:hover{transform:scale(1.04)}
+.dq-promo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.dq-promo img,.dq-st img{width:100%;border-radius:4px;display:block;object-fit:cover}
+.dq-promo img{aspect-ratio:1.43}
+.dq-st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:520px}
+.dq-st img{aspect-ratio:9/16}
+@media(max-width:700px){.dq-ig{grid-template-columns:minmax(0,1fr)}.dq-ph{margin:0 auto}.dq-promo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.gal img{width:100%;border-radius:12px;display:block}
+.thumb img.fit{object-fit:contain;padding:10px}
+.gal:has(img){grid-template-columns:minmax(0,1fr)}
+.gal:has(img:nth-child(3)){grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal:has(img:nth-child(3)) img:first-child{grid-column:1/-1}
+.gal>div:only-child{grid-column:1/-1;aspect-ratio:16/5}
+.meta{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:640px}
+.card .tg{display:block;font-size:12px;font-weight:600;color:var(--olive);margin-bottom:4px}
+
+.bk-stage{display:flex;justify-content:center;align-items:center;padding:20px 0 8px;overflow:hidden}
+.book{position:relative;width:calc(var(--pw) * var(--cols));height:calc(var(--pw) * 1.1163);perspective:2800px;transform:translateX(var(--shift,0px));transition:transform .85s cubic-bezier(.3,.7,.2,1);cursor:pointer;user-select:none}
+.book .leaf{animation:none;position:absolute;top:0;height:100%;transform-style:preserve-3d;transform-origin:left center;transition:transform .9s cubic-bezier(.45,.05,.25,1)}
+.book[data-mode=spread] .leaf{left:50%;width:50%}
+.book[data-mode=single] .leaf{left:0;width:100%}
+.book .leaf.flipped{transform:rotateY(-180deg)}
+.book .face{position:absolute;inset:0;overflow:hidden;background:#F0EEE9;backface-visibility:hidden;box-shadow:0 22px 22px -22px rgba(0,0,0,.9)}
+.book .face.back{transform:rotateY(180deg)}
+.book .face::after{content:"";position:absolute;inset:0;pointer-events:none}
+.book .face.front::after{background:linear-gradient(90deg,rgba(0,0,0,.07),transparent 2.5%)}
+.book .face.back::after{background:linear-gradient(270deg,rgba(0,0,0,.07),transparent 2.5%)}
+.book .face img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
+.book:focus-visible{outline:3px solid var(--y);outline-offset:6px}
+
+:root[data-tema=escuro]{color-scheme:dark}
+[data-tema=escuro] body,[data-tema=escuro] #projetos{background:#12170e}
+[data-tema=escuro] body>nav{background:rgba(18,23,14,.92);border-color:#ffffff14}
+[data-tema=escuro] body>nav .links a,[data-tema=escuro] .cfg-b{color:#E8E2C8;border-color:#E8E2C8}
+[data-tema=escuro] body>nav .links a:hover{background:#ffffff12}
+[data-tema=escuro] :is(.head h2,.gtitle,.card h3){color:#EDE7CF}
+[data-tema=escuro] :is(.head p,.ghead p,.mark,.card p){color:#bdb9a4}
+[data-tema=escuro] .group{border-color:#ffffff18}
+[data-tema=escuro] .areas{background:rgba(30,38,24,.94);border-color:#ffffff18}
+[data-tema=escuro] .areas a{color:#E8E2C8}
+[data-tema=escuro] .areas a.on{background:#E8E2C8;color:#12170e}
+[data-tema=escuro] .card:not(.tcc){background:#1c2316}
+[data-tema=escuro] .card .more{color:#ef8b7c}
+[data-tema=escuro] .cfg-p{background:#1c2316;color:#E8E2C8;border-color:#ffffff18}
+[data-tema=escuro] .seg{background:#ffffff12}
+[data-tema=escuro] .seg button,[data-tema=escuro] .cfg-r{color:#E8E2C8}
+[data-tema=escuro] .seg button[aria-pressed=true]{background:#E8E2C8;color:#12170e}
+[data-tema=escuro] #destaque{background:#343b1d}
+[data-tema=escuro] :is(#destaque,#sobre,#contato,.marquee){color:#F2EDD4}
+[data-tema=escuro] #sobre{background:#0e140b}
+[data-tema=escuro] .btn.cream{background:#F2EDD4;color:#274021}
+[data-tema=escuro] .marquee{background:#1b2613}
+[data-tema=escuro] #contato{background:#3a0c0d}
+[data-tema=escuro] .path{background:#1c2316;color:#E8E2C8}
+[data-tema=escuro] .path p{color:#bdb9a4}
+[data-tema=escuro] .path .btn.line{color:#E8E2C8}
+[data-tema=escuro] .ph-news{background:#2a2f22}
+
+@media(max-width:900px){.cfg-b span{display:none}.cfg-b{padding:0 11px}}
+@media(max-width:780px){body>nav .btn{display:none}}
+@media(min-width:601px){.areas{flex-wrap:wrap;border-radius:26px}}
+
+:root[data-tema=escuro]{color-scheme:dark}
+[data-tema=escuro] body,[data-tema=escuro] #projetos{background:#12170e}
+[data-tema=escuro] body>nav{background:rgba(18,23,14,.92);border-color:#ffffff14}
+[data-tema=escuro] body>nav .links a,[data-tema=escuro] .cfg-b{color:#E8E2C8;border-color:#E8E2C8}
+[data-tema=escuro] body>nav .links a:hover{background:#ffffff12}
+[data-tema=escuro] :is(.head h2,.gtitle,.card h3){color:#EDE7CF}
+[data-tema=escuro] :is(.head p,.ghead p,.mark,.card p){color:#bdb9a4}
+[data-tema=escuro] .group{border-color:#ffffff18}
+[data-tema=escuro] .areas{background:rgba(30,38,24,.94);border-color:#ffffff18}
+[data-tema=escuro] .areas a{color:#E8E2C8}
+[data-tema=escuro] .areas a.on{background:#E8E2C8;color:#12170e}
+[data-tema=escuro] .card:not(.tcc){background:#1c2316}
+[data-tema=escuro] .card .more{color:#ef8b7c}
+[data-tema=escuro] .cfg-p{background:#1c2316;color:#E8E2C8;border-color:#ffffff18}
+[data-tema=escuro] .seg{background:#ffffff12}
+[data-tema=escuro] .seg button,[data-tema=escuro] .cfg-r{color:#E8E2C8}
+[data-tema=escuro] .seg button[aria-pressed=true]{background:#E8E2C8;color:#12170e}
+[data-tema=escuro] #destaque{background:#343b1d}
+[data-tema=escuro] :is(#destaque,#sobre,#contato,.marquee){color:#F2EDD4}
+[data-tema=escuro] #sobre{background:#0e140b}
+[data-tema=escuro] .btn.cream{background:#F2EDD4;color:#274021}
+[data-tema=escuro] .marquee{background:#1b2613}
+[data-tema=escuro] #contato{background:#3a0c0d}
+[data-tema=escuro] .path{background:#1c2316;color:#E8E2C8}
+[data-tema=escuro] .path p{color:#bdb9a4}
+[data-tema=escuro] .path .btn.line{color:#E8E2C8}
+[data-tema=escuro] .ph-news{background:#2a2f22}
+
+@media(max-width:900px){.dq-hero .dq-in,.dq-two{grid-template-columns:minmax(0,1fr)}.dq-stats .dq-in,.dq-dd,.dq-val{grid-template-columns:repeat(2,minmax(0,1fr))}.dq-mv{grid-template-columns:repeat(2,minmax(0,1fr))}.dq-cover{max-width:440px}}
+@media(max-width:700px){.spread{grid-template-columns:1fr;aspect-ratio:1600/1786;max-width:480px}.spread::after{display:none}.dq-sw{grid-template-columns:repeat(2,minmax(0,1fr))}.tl{grid-template-columns:minmax(0,1fr)}.dq-nav{display:none}.cfg-b span{display:none}}
+@media(max-width:460px){.dq-stats .dq-in,.dq-dd,.dq-val{grid-template-columns:minmax(0,1fr)}}
+
+:root[data-tema=escuro]{color-scheme:dark}
+[data-tema=escuro] body,[data-tema=escuro] #projetos{background:#12170e}
+[data-tema=escuro] body>nav{background:rgba(18,23,14,.92);border-color:#ffffff14}
+[data-tema=escuro] body>nav .links a,[data-tema=escuro] .cfg-b{color:#E8E2C8;border-color:#E8E2C8}
+[data-tema=escuro] body>nav .links a:hover{background:#ffffff12}
+[data-tema=escuro] :is(.head h2,.gtitle,.card h3){color:#EDE7CF}
+[data-tema=escuro] :is(.head p,.ghead p,.mark,.card p){color:#bdb9a4}
+[data-tema=escuro] .group{border-color:#ffffff18}
+[data-tema=escuro] .areas{background:rgba(30,38,24,.94);border-color:#ffffff18}
+[data-tema=escuro] .areas a{color:#E8E2C8}
+[data-tema=escuro] .areas a.on{background:#E8E2C8;color:#12170e}
+[data-tema=escuro] .card:not(.tcc){background:#1c2316}
+[data-tema=escuro] .card .more{color:#ef8b7c}
+[data-tema=escuro] .cfg-p{background:#1c2316;color:#E8E2C8;border-color:#ffffff18}
+[data-tema=escuro] .seg{background:#ffffff12}
+[data-tema=escuro] .seg button,[data-tema=escuro] .cfg-r{color:#E8E2C8}
+[data-tema=escuro] .seg button[aria-pressed=true]{background:#E8E2C8;color:#12170e}
+[data-tema=escuro] #destaque{background:#343b1d}
+[data-tema=escuro] :is(#destaque,#sobre,#contato,.marquee){color:#F2EDD4}
+[data-tema=escuro] #sobre{background:#0e140b}
+[data-tema=escuro] .btn.cream{background:#F2EDD4;color:#274021}
+[data-tema=escuro] .marquee{background:#1b2613}
+[data-tema=escuro] #contato{background:#3a0c0d}
+[data-tema=escuro] .path{background:#1c2316;color:#E8E2C8}
+[data-tema=escuro] .path p{color:#bdb9a4}
+[data-tema=escuro] .path .btn.line{color:#E8E2C8}
+[data-tema=escuro] .ph-news{background:#2a2f22}
+
+@media(max-width:900px){
+  #destaque .wrap,#sobre .wrap{grid-template-columns:minmax(0,1fr)}
+  .stage{max-width:620px;width:100%;margin:0 auto}
+  .portrait{max-width:400px;margin:0 auto 20px}
+  .paths{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+  .ghead{grid-template-columns:minmax(0,1fr)}
+  .gcards{grid-template-columns:minmax(0,1fr)}
+  .gcards.one .card{flex-direction:column}
+  .areas{top:60px}
+}
+@media(max-width:600px){
+  body>nav .btn{display:none}
+  body>nav .logo img{height:20px}
+  body>nav .links a{padding:10px 6px;font-size:13px}
+  body>nav .wrap{gap:10px}
+  svg.deco{display:none}
+  .blocks,.gal{grid-template-columns:minmax(0,1fr)}
+  .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sec{grid-template-columns:minmax(0,1fr);gap:8px}
+  .stage{min-height:300px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* menu celular */
+.mb{all:unset;display:none;box-sizing:border-box;cursor:pointer;width:44px;height:44px;border-radius:999px;border:1.5px solid var(--green);position:relative;flex:none}
+.mb i{position:absolute;left:12px;right:12px;height:2px;border-radius:2px;background:var(--green);transition:transform .3s,opacity .2s,top .3s}
+.mb i:nth-child(1){top:15px}.mb i:nth-child(2){top:20.5px}.mb i:nth-child(3){top:26px}
+.mb[aria-expanded=true] i:nth-child(1){top:20.5px;transform:rotate(45deg)}
+.mb[aria-expanded=true] i:nth-child(2){opacity:0}
+.mb[aria-expanded=true] i:nth-child(3){top:20.5px;transform:rotate(-45deg)}
+.mb:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.links .only-m{display:none}
+[data-tema=escuro] .mb{border-color:#E8E2C8}[data-tema=escuro] .mb i{background:#E8E2C8}
+@media(max-width:700px){
+  body>nav .mb{display:block}
+  body>nav .btn{display:none}
+  body>nav .cfg{margin-left:auto}
+  body>nav .cfg-b{min-height:44px;width:44px;padding:0;justify-content:center}
+  body>nav .logo img{height:20px}
+  body>nav .links{position:absolute;left:0;right:0;top:100%;margin:0;flex-direction:column;gap:2px;padding:10px max(5vw,18px) 18px;background:var(--cream);border-bottom:1px solid #27402122;box-shadow:0 18px 30px -18px #0004;overflow:visible;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+  body>nav.open .links{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+  body>nav .links a{padding:14px 12px!important;font-size:18px!important;font-family:var(--hf,inherit)}
+  body>nav .links .only-m{display:block;margin-top:8px;text-align:center;background:var(--red);color:#fff;border-radius:999px}
+  [data-tema=escuro] body>nav .links{background:#12170e;border-color:#ffffff14}
+  [data-tema=escuro] body>nav .links .only-m{color:#fff}
+}
+
+/* sem flash azul ao virar página */
+html{-webkit-tap-highlight-color:transparent}
+#book,#book *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#book img{-webkit-user-drag:none}
+.book:focus{outline:none}
+.book:focus-visible{outline:3px solid var(--y);outline-offset:6px}
+#book ::selection{background:transparent}
+
+/* ===== lightbox ===== */
+.zoomable{cursor:zoom-in}
+.gal img{transition:transform .35s,box-shadow .35s}
+@media(hover:hover){.gal img:hover{transform:translateY(-3px);box-shadow:0 18px 34px -18px #0008}}
+.zw{position:relative;display:block}
+.zw::after{content:"";position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:rgba(15,15,15,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7'/%3E%3C/svg%3E") center/16px no-repeat;backdrop-filter:blur(4px);pointer-events:none;opacity:.9}
+.lb{position:fixed;inset:0;z-index:200;background:#0b0b0b;display:none;flex-direction:column;touch-action:none;-webkit-user-select:none;user-select:none}
+.lb.on{display:flex;animation:lbin .25s ease}
+@keyframes lbin{from{opacity:0}}
+.lb-bar{display:flex;align-items:center;justify-content:space-between;padding:max(10px,env(safe-area-inset-top)) 12px 6px;color:#eee;font:600 14px Montserrat,sans-serif;position:relative;z-index:2}
+.lb-b{all:unset;box-sizing:border-box;cursor:pointer;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;background:rgba(255,255,255,.1)}
+.lb-b:hover{background:rgba(255,255,255,.2)}.lb-b:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.lb-b svg{width:22px;height:22px}
+.lb-stage{flex:1;position:relative;overflow:hidden;display:grid;place-items:center}
+.lb-img{max-width:94vw;max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);object-fit:contain;border-radius:6px;transform-origin:center;will-change:transform;transition:transform .25s ease,opacity .2s;-webkit-user-drag:none;box-shadow:0 30px 60px -20px #000}
+.lb-img.drag{transition:none}
+.lb-nav{position:absolute;top:50%;translate:0 -50%;z-index:2}
+.lb-prev{left:12px}.lb-next{right:12px}
+.lb-dots{display:flex;gap:6px;justify-content:center;padding:10px 0 max(14px,env(safe-area-inset-bottom));flex-wrap:wrap;max-width:90vw;margin:0 auto}
+.lb-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3)}.lb-dots i.on{background:#fff}
+.lb-hint{position:absolute;bottom:8px;left:50%;translate:-50% 0;color:#aaa;font:500 12px Montserrat,sans-serif;white-space:nowrap;pointer-events:none}
+@media(max-width:700px){.lb-nav{display:none}.lb-img{max-width:100vw;border-radius:0}}
+@media(min-width:701px){.lb-hint{display:none}}
+.zhint{display:flex;align-items:center;gap:8px;margin:24px 0 -6px;font-size:13px;font-weight:600;opacity:.7}.zhint svg{width:16px;height:16px;flex:none}
+@media(hover:hover) and (min-width:701px){.zhint{display:none}}
+/* ===== mobile polish ===== */
+.case .x .sm{display:none}
+@media(max-width:700px){
+  .case .top{padding:10px 16px}
+  .case .top span{font-size:13px}
+  .case .x{padding:0 16px}
+  .case .x .lg{display:none}.case .x .sm{display:inline}
+  .case .hero img{max-height:none;width:100%}
+  .case .body{padding:28px 18px 64px}
+  .case h2{font-size:clamp(34px,10vw,48px)}
+  .meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 28px}
+  .sec{grid-template-columns:minmax(0,1fr);gap:6px;margin-bottom:26px}
+  .gal,.gal:has(img),.gal:has(img:nth-child(3)){grid-template-columns:minmax(0,1fr)!important;gap:12px}
+  .gal img{border-radius:10px}
+  .gcards .thumb,.thumb{aspect-ratio:16/11}
+  .card .body,.card>div:not(.thumb){padding-left:18px;padding-right:18px}
+  .zw::after{width:30px;height:30px;right:8px;bottom:8px;background-size:14px}
+}
+
+/* galeria em linhas justificadas */
+.gal:has(.grow){display:flex!important;flex-direction:column;gap:16px}
+.gal .grow{display:flex!important;gap:16px;align-items:stretch;aspect-ratio:auto!important;padding:0!important;background:none!important;opacity:1!important;border-radius:0!important;grid-column:auto!important}
+.gal .grow img{flex:var(--a) 1 0;width:0;min-width:0;height:auto;object-fit:cover;grid-column:auto!important}
+.gal .grow:only-child img,.gal .grow img:only-child{max-height:none}
+@media(max-width:700px){.gal:has(.grow),.gal .grow{gap:12px}}
+
+.autoral{display:flex;gap:10px;align-items:flex-start;max-width:1040px;margin:8px auto 22px;padding:14px 18px;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:12px;font-size:13px;line-height:1.5;opacity:.85}
+.autoral svg{width:18px;height:18px;flex:none;margin-top:1px}
+.case .autoral{width:calc(100% - 2*max(5vw,18px));max-width:calc(1040px - 2*max(5vw,18px))}
+footer .legal{display:block;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15)}
+footer .legal p{margin:0;font-size:12px;line-height:1.6;opacity:.75;max-width:90ch}
+
+@media(min-width:701px){#sobre .sb-txt{container-type:inline-size}#sobre .sb-txt h2{white-space:nowrap;font-size:clamp(36px,10.4cqi,78px)}}
+
+/* ===== imagens mais atrativas ===== */
+.thumb img,.gal img,.case .hero img{filter:saturate(1.08) contrast(1.04)}
+.thumb{isolation:isolate}
+.thumb img{transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .6s}
+.card:hover .thumb img{transform:scale(1.07);filter:saturate(1.15) contrast(1.06)}
+.thumb::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 48%,transparent 62%);transform:translateX(-120%);transition:transform 0s}
+.card:hover .thumb::before{transform:translateX(120%);transition:transform 1.1s ease}
+.thumb{box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.card{box-shadow:0 2px 0 #27402114,0 20px 40px -32px #27402155}
+.card:hover{box-shadow:0 30px 60px -28px #274021aa}
+.gal .grow img,.gal img{border-radius:14px;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 22px 44px -26px rgba(0,0,0,.55)}
+.img-rv{opacity:0;transform:translateY(26px) scale(.97);filter:blur(6px) saturate(1.08)}
+.img-rv.in{opacity:1;transform:none;filter:saturate(1.08) contrast(1.04);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1),filter .8s ease}
+.case .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:22%;pointer-events:none;background:linear-gradient(transparent,color-mix(in srgb,var(--bg) 55%,transparent))}
+[data-anim=off] .img-rv{opacity:1!important;transform:none!important;filter:none!important}
+@media (prefers-reduced-motion:reduce){.img-rv{opacity:1;transform:none;filter:none}.thumb::before{display:none}}
+</style>
+<script>
+const GA={"pj/edu-cartoes2.jpg":1.6,"pj/edu-cartoes.jpg":1.6,"pj/hk-tote.jpg": 1.6, "pj/edu-card.jpg": 1.6, "pj/cg-copa-cafe.jpg": 1.6,"pj/rio-tags.jpg":1.3333,"pj/rio-foto.jpg": 1.6, "pj/edu-foto.jpg": 1.6,"pj/hk-tags.jpg": 1.7778, "pj/edu-capa.jpg": 1.7778, "pj/cg-copa-capa.jpg": 1.7778, "pj/rio-bag.jpg": 1.6,"pj/al-mb.jpg":1.7778,"pj/al-mc.jpg":1.7778,"pj/al07.jpg":0.8,"pj/al06.jpg":0.8,"pj/al04.jpg":0.8,"pj/al05.jpg":0.8,"pj/al08.jpg":0.8,"pj/al13.jpg":0.8,"pj/al14.jpg":0.8,"pj/al15.jpg":0.8,"pj/al16.jpg":0.8,"pj/al17.jpg":0.8,"pj/al18.jpg":0.8,"pj/al00.jpg":0.8,"pj/al01.jpg":0.8,"pj/al02.jpg":0.8,"pj/al03.jpg":0.8,"pj/ol-mb.jpg":1.7778,"pj/ol-mc.jpg":1.7778,"pj/go05.jpg":1.0,"pj/go06.jpg":1.0,"pj/go04.jpg":1.0,"pj/go00.jpg":1.0,"pj/go07.jpg":1.0,"pj/go08.jpg":1.0,"pj/rh02.jpg":0.5625,"pj/rh00.jpg":0.5625,"pj/rh03.jpg":0.5625,"pj/rh05.jpg":0.5625,"pj/rh04.jpg":0.5625,"pj/rh06.jpg":0.5625,"pj/rh07.jpg":0.5625,"pj/rh09.jpg":0.5625,"pj/rh10.jpg":0.5625,"pj/rh08.jpg":0.5625,"pj/al-ma.jpg":1.7778,"pj/ol-ma.jpg":1.7778,"pj/eco-caixa.jpg":1.7778,"pj/eco-comp.jpg":1.7778,"pj/eco-cartas.jpg":1.7778,"pj/eco-setup.jpg":1.7778,"pj/eco-id.jpg":1.7778,"pj/eco-mkt.jpg":1.7778,"pj/eco-ideias.jpg":1.7778,"pj/eco-capa.jpg":1.7778,"pj/pl-mb.jpg":1.7778,"pj/pl-mc.jpg":1.7778,"pj/pl-00.jpg":0.8,"pj/pl-11.jpg":0.8,"pj/pl-12.jpg":0.8,"pj/pl-13.jpg":0.8,"pj/pl-14.jpg":0.8,"pj/pl-03.jpg":0.8,"pj/pl-04.jpg":0.8,"pj/pl-02.jpg":0.8,"pj/pl-01.jpg":0.8,"pj/pl-15.jpg":0.8,"pj/pl-18.jpg":0.8,"pj/pl-05.jpg":0.8,"pj/pl-08.jpg":0.8,"pj/pl-21.jpg":0.8,"pj/pl-22.jpg":0.8,"pj/pl-23.jpg":0.8,"pj/pl-24.jpg":0.8,"pj/pl-25.jpg":0.8,"pj/pl-35.jpg":0.8,"pj/pl-ma.jpg":1.7778,"pj/p70-mb.jpg":1.7778,"pj/p70-mc.jpg":1.7778,"pj/p70-md.jpg":1.7778,"pj/p70-capa.jpg":0.9902,"pj/p70-tabuleiro.jpg":1.0,"pj/p70-cartas.jpg":1.933,"pj/p70-logos.jpg":0.7073,"pj/p70-caixa.jpg":0.644,"pj/p70-ma.jpg":1.7778,"pj/zq-capa.jpg":1.9753,"pj/zq-s8.jpg":1.7778,"pj/zq-s9.jpg":1.7778,"pj/zq-s10.jpg":1.7778,"pj/zq-s11.jpg":1.7778,"pj/zq-s12.jpg":1.7778,"pj/zq-s13.jpg":1.7778,"pj/zq-s16.jpg":1.7778,"pj/tx-capa.jpg":1.5291,"pj/tx-bolsa.jpg":1.6414,"pj/tx-estrela.jpg":0.9955,"pj/tx-ziper.jpg":0.7336,"pj/tx-aberta.jpg":0.7336,"pj/tx-detalhe.jpg":0.4102,"pj/tx-produto.jpg":0.6833,"pj/tx-retalhos.jpg":0.995,"pj/tx-superficies.jpg":1.9865,"pj/tx-molde1.jpg":1.6138,"pj/tx-molde2.jpg":1.6211,"pj/tx-prensa.jpg":1.6029,"pj/men-logo.jpg":1.7778,"pj/men-simbolo.jpg":1.7778,"pj/men-cores.jpg":1.7778,"pj/men-pattern.jpg":1.7778,"pj/men-posneg.jpg":1.7778,"pj/men-cartao.jpg":1.7778,"pj/men-ecobag.jpg":1.7778,"pj/men-timbrado.jpg":1.7778,"pj/men-cracha.jpg":1.7778,"pj/men-envelope.jpg":1.7778,"pj/men-adesivo.jpg":1.7778,"pj/men-assinatura.jpg":1.7778,"pj/men-redes.jpg":1.7778,"pj/men-bottons.jpg":1.7778,"pj/men-ma.jpg":1.7778,"pj/cg-copa-mb.jpg":1.7778,"pj/cg-copa-figurinhas.jpg":0.714,"pj/cg-copa-band1.jpg":1.6043,"pj/cg-copa-band2.jpg":1.6043,"pj/cg-copa-band3.jpg":1.6043,"pj/cg-decore-jantar.jpg":0.8,"pj/cg-dec-a3.jpg":1.0,"pj/cg-mw-c4.jpg":0.8,"pj/cg-mw-saude.jpg":0.8,"pj/cg-copa-ma.jpg":1.7778,"pj/cg-convite-3.jpg":1.0,"pj/cg-dec-a4.jpg":1.0,"pj/cg-dec-a2.jpg":1.0,"pj/cg-dec-ma.jpg":1.7778,"pj/cg-copa-prato.jpg":1.4011,"pj/cg-copa-adesivo.jpg":1.1429,"pj/cg-cat-ma.jpg":1.7778,"pj/cg-mw-c5.jpg":0.8,"pj/cg-mw-mb.jpg":1.7778,"pj/cg-dec-a1.jpg":1.0,"pj/cg-copa-album.jpg":1.4916,"pj/cg-cat-mb.jpg":1.7778,"pj/cg-copa-a3.jpg":1.3962,"pj/cg-cafe-mc.jpg":1.7778,"pj/cg-card-1.jpg":0.5,"pj/cg-mw-pais.jpg":0.8,"pj/cg-cafe-ma.jpg":1.7778,"pj/cg-cafe-mb.jpg":1.7778,"pj/cg-dec-allegra.jpg":0.8,"pj/cg-dec-qtd.jpg":0.8,"pj/cg-mw-ma.jpg":1.7778,"pj/cg-cat-md.jpg":1.7778,"pj/cg-dec-mb.jpg":1.7778,"pj/cg-cat-capa.jpg":1.0,"pj/cg-cat-mc.jpg":1.7778,"pj/cg-card-2.jpg":0.5,"pj/cg-mw-c2.jpg":0.8,"pj/cg-mw-c1.jpg":0.8,"pj/cg-copa-mb.jpg":1.7778,"pj/cg-mw-c3.jpg":0.8,"pj/cg-convite-5.jpg":0.5747,"pj/cg-mw-treino.jpg":0.8,"pj/cg-dec-pais.jpg":0.8,"pj/cg-copa-a5.jpg":0.7127,"pj/cg-decore-office.jpg":0.8,"pj/cg-mw-estrutura.jpg":0.8,"pj/cg-convite-4.jpg":1.0,"pj/cg-convite-3.jpg":1.0,"pj/cg-mw-ma.jpg":1.7778,"pj/cg-mw-c4.jpg":0.8,"pj/cg-dec-a1.jpg":1.0,"pj/cg-copa-ma.jpg":1.7778,"pj/cg-mw-mb.jpg":1.7778,"pj/cg-dec-a4.jpg":1.0,"pj/cg-mw-c2.jpg":0.8,"pj/cg-cafe-mc.jpg":1.7778,"pj/cg-dec-ma.jpg":1.7778,"pj/cg-mw-estrutura.jpg":0.8,"pj/cg-decore-office.jpg":0.8,"pj/cg-decore-jantar.jpg":0.8,"pj/cg-cafe-mb.jpg":1.7778,"pj/cg-dec-mb.jpg":1.7778,"pj/cg-copa-mb.jpg":1.7778,"pj/cg-mw-c1.jpg":0.8,"pj/cg-mw-c3.jpg":0.8,"pj/cg-cafe-ma.jpg":1.7778,"pj/cg-dec-a2.jpg":1.0,"pj/cg-mw-c5.jpg":0.8,"pj/cg-dec-a3.jpg":1.0,"pj/cg-convite-5.jpg":0.5747,"pj/cg-mw-pais.jpg":0.8,"pj/cg-copa-a5.jpg":0.7127,"pj/cg-card-1.jpg":0.5,"pj/cg-copa-a3.jpg":1.3962,"pj/cg-card-2.jpg":0.5,"pj/cg-convite-4.jpg":1.0,"pj/cg-mw-saude.jpg":0.8,"pj/rio-tags.jpg":1.3333,"pj/rio-mb.jpg":1.7778,"pj/hk-logos.jpg":1.4134,"pj/ps-wire.jpg":1.2612,"pj/ps-mapa.jpg":1.2624,"pj/hk-padrao.jpg":1.4134,"pj/g-fix-i-060.jpg":0.9871,"pj/rio-sacola.jpg":1.7784,"pj/wt-9.jpg":1.7778,"pj/let-estampa.jpg":1.4147,"pj/g-fix-i-082.jpg":0.725,"pj/hk-ma.jpg":1.7778,"pj/rio-ma.jpg":1.7778,"pj/enc-t1.jpg":1.0,"pj/wt-11.jpg":1.7778,"pj/mm-d.jpg":1.7778,"pj/wt-13.jpg":1.7778,"pj/men-col.jpg":0.6648,"pj/rio-md.jpg":1.7778,"pj/camps-bill.jpg":1.7778,"pj/mm-tipo.jpg":1.4134,"pj/g-i-071.jpg":1.3408,"pj/mm-a.jpg":1.7778,"pj/let-mc.jpg":1.7778,"pj/mm-simpl.jpg":1.4134,"pj/g-fix-i-066.jpg":1.2201,"pj/camps-md.jpg":1.7778,"pj/g-i-083.jpg":1.7744,"pj/ps-cont.jpg":1.6,"pj/ps-serv.jpg":1.6,"pj/let-bloco.jpg":1.3333,"pj/g-fix-i-065.jpg":1.2201,"pj/let-ma.jpg":1.7778,"pj/ps-mob.jpg":0.4621,"pj/mm-cores.jpg":1.4134,"pj/g-fix-i-058.jpg":0.6866,"pj/camps-mb.jpg":1.7778,"pj/let-md.jpg":1.7778,"pj/camps-mc.jpg":1.7778,"pj/edu-col.jpg":0.7407,"pj/edu-md.jpg":1.7778,"pj/mm-stickers.jpg":1.4134,"pj/edu-mc.jpg":1.7778,"pj/wt-14.jpg":1.7778,"pj/rio-cartao.jpg":0.9463,"pj/let-caderno.jpg":1.3333,"pj/camps-col.jpg":0.5926,"pj/g-i-081.jpg":0.4708,"pj/men-pins.jpg":1.7349,"pj/hk-mock.jpg":1.4134,"pj/hk-tipo.jpg":1.4134,"pj/camps-ma.jpg":1.7778,"pj/enc-t5.jpg":2.0,"pj/mm-c.jpg":1.7778,"pj/hk-cores.jpg":1.4134,"pj/hk-mc.jpg":1.7778,"pj/mm-env.jpg":1.4134,"pj/edu-ma.jpg":1.7778,"pj/enc-mock.jpg":1.7778,"pj/ps-mock.jpg":1.7778,"pj/rio-col.jpg":0.6481,"pj/edu-mb.jpg":1.7778,"pj/wt-banner.jpg":1.6079,"pj/mm-b.jpg":1.7778,"pj/ps-home.jpg":1.6,"pj/wt-18.jpg":1.7778,"pj/let-ecobag.jpg":1.3333,"pj/let-caixa.jpg":1.3333,"pj/enc-t7.jpg":1.0,"pj/hk-intro.jpg":1.4134,"pj/hk-mb.jpg":1.7778,"pj/let-cartao.jpg":1.3333,"pj/zeq-mock.jpg":1.7778,"pj/mm-var.jpg":1.4134,"pj/hk-md.jpg":1.7778,"pj/let-mb.jpg":1.7778,"pj/eco-mock.jpg":1.7778,"pj/rio-mc.jpg":1.7778,"pj/edu-cards.jpg":1.7421};
+function galRows(g,t){
+  const mob=matchMedia('(max-width:700px)').matches,T=mob?0:2.3;
+  const im=u=>{const a=GA[u]||1.5;return `<img class="zoomable" src="${u}" alt="Imagem do projeto ${t}" loading="lazy" style="--a:${a};aspect-ratio:${a}">`};
+  const rows=[];let cur=[],sum=0;
+  g.forEach((u,k)=>{const a=GA[u]||1.5;
+    if(k===0&&a>=1.2){rows.push([u]);return}
+    cur.push(u);sum+=a;
+    if(sum>=T||mob){rows.push(cur);cur=[];sum=0}});
+  if(cur.length){ if(rows.length>1&&sum<1.2&&rows[rows.length-1].length<3)rows[rows.length-1].push(...cur);else rows.push(cur)}
+  return rows.map(r=>`<div class="grow">${r.map(im).join('')}</div>`).join('');
+}
+addEventListener('resize',()=>{const c=document.querySelector('.case.open #case-gal');if(!c||!c.dataset.g)return});
+</script>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sp" viewBox="0 0 100 100"><path d="M50 0C54 38 62 46 100 50C62 54 54 62 50 100C46 62 38 54 0 50C38 46 46 38 50 0Z"/></symbol></svg>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#destaque" aria-label="Djulia Delfino, início"><img src="assets/logo-h-red.png" alt="Djulia Delfino"></a>
+    <div class="links" id="nav-links">
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="only-m" href="curriculo.html">Currículo</a>
+    </div>
+    <div class="cfg">
+      <button class="cfg-b" id="cfg-b" type="button" aria-expanded="false" aria-controls="cfg-p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Ajustes</span></button>
+      <div class="cfg-p" id="cfg-p" hidden>
+        <div class="cfg-g"><span>Tema</span><div class="seg" data-k="tema"><button type="button" data-v="claro">Claro</button><button type="button" data-v="escuro">Escuro</button></div></div>
+        <div class="cfg-g"><span>Animações</span><div class="seg" data-k="fx"><button type="button" data-v="on">Ligadas</button><button type="button" data-v="off">Reduzidas</button></div></div>
+        <div class="cfg-g"><span>Tamanho do texto</span><div class="seg" data-k="size"><button type="button" data-v="s" aria-label="Texto menor">A−</button><button type="button" data-v="m" aria-label="Texto padrão">A</button><button type="button" data-v="l" aria-label="Texto maior">A+</button><button type="button" data-v="xl" aria-label="Texto muito maior">A++</button></div></div>
+        <button class="cfg-r" type="button" id="cfg-r">Restaurar padrão</button>
+      </div>
+    </div>
+    <a class="btn red" href="curriculo.html">Currículo</a>
+    <button class="mb" id="mb" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+
+<header class="band" id="destaque">
+  <span class="deco fl spin" style="width:min(320px,42vw);right:3%;top:4%;color:#ffffff10"></span>
+  <span class="deco fl spin" style="width:min(170px,28vw);left:3%;bottom:4%;color:#27402155;animation-duration:80s"></span>
+  <svg class="deco spark tw" style="width:26px;left:46%;top:12%;color:#f2edd4aa"><use href="#sp"/></svg>
+  <svg class="deco spark tw" style="width:16px;left:6%;top:30%;color:#f2edd480"><use href="#sp"/></svg>
+  <div class="wrap">
+    <div>
+      <span class="kicker intro" style="--d:0s"><svg><use href="#sp"/></svg>Projeto em destaque · Trabalho de conclusão de curso</span>
+      <h1>Desfoque</h1>
+      <div class="script intro" style="--d:.55s">desfocar o óbvio, enxergar além</div>
+      <p class="intro" style="--d:.7s">Meu TCC em Design Visual: um jornal que coloca o homem no lugar da mulher para revelar a misoginia que passa despercebida. Jornal impresso de 16 páginas, site e redes sociais.</p>
+      <ul class="tags intro" style="--d:.8s"><li>Pesquisa</li><li>Gestão</li><li>Editorial</li><li>Social media</li><li>Web</li></ul>
+      <div class="ctas intro" style="--d:.9s">
+        <button class="btn red" type="button" data-open="dq">Ver o projeto</button>
+        <a class="btn line" href="#projetos">Todos os projetos</a>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>jornaldesfoque.vercel.app</span></div>
+        <div class="vp"><img class="sitep" src="dq/site.jpg" alt=""></div>
+      </div>
+      <div class="paper">
+        <div class="sheet img"><img src="dq/j/p02.jpg" alt=""></div>
+        <div class="sheet img leaf"><img src="dq/j/p01.jpg" alt=""></div>
+      </div>
+      <div class="phone"><div class="scr"><img src="dq/ig-perfil.jpg" alt=""></div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="marquee" aria-hidden="true"><div class="track"><div style="display:flex"><span>Identidade visual<svg><use href="#sp"/></svg></span><span>Branding<svg><use href="#sp"/></svg></span><span>Editorial<svg><use href="#sp"/></svg></span><span>Marketing<svg><use href="#sp"/></svg></span><span>Web<svg><use href="#sp"/></svg></span><span>Identidade visual<svg><use href="#sp"/></svg></span><span>Branding<svg><use href="#sp"/></svg></span><span>Editorial<svg><use href="#sp"/></svg></span><span>Marketing<svg><use href="#sp"/></svg></span><span>Web<svg><use href="#sp"/></svg></span></div><div style="display:flex"><span>Identidade visual<svg><use href="#sp"/></svg></span><span>Branding<svg><use href="#sp"/></svg></span><span>Editorial<svg><use href="#sp"/></svg></span><span>Marketing<svg><use href="#sp"/></svg></span><span>Web<svg><use href="#sp"/></svg></span><span>Identidade visual<svg><use href="#sp"/></svg></span><span>Branding<svg><use href="#sp"/></svg></span><span>Editorial<svg><use href="#sp"/></svg></span><span>Marketing<svg><use href="#sp"/></svg></span><span>Web<svg><use href="#sp"/></svg></span></div></div></div>
+<section class="band" id="projetos">
+  <svg class="deco spark tw" style="width:22px;right:4%;top:34px;color:var(--red)"><use href="#sp"/></svg>
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Projetos</h2>
+      <p>Organizados por área: role a página para passar por cada uma ou use o menu para ir direto. Clique em um projeto para ver o processo completo.</p>
+    </div>
+    <nav class="areas" id="areas" aria-label="Áreas"></nav>
+    <div id="groups"></div>
+  </div>
+</section>
+
+<section class="band" id="sobre">
+  <span class="deco fl spin" style="width:min(260px,36vw);right:3%;bottom:4%;color:#ffffff0c;animation-duration:90s"></span>
+  <div class="wrap">
+    <div class="portrait rv">
+      <span class="fl"></span>
+      <img src="assets/djulia.jpg" alt="Retrato de Djulia Delfino">
+      <img class="stamp" src="assets/selo-red.png" alt="">
+    </div>
+    <div class="sb-txt">
+      <h2 class="rv">Oi, eu sou a Djulia</h2>
+      <div class="script">designer visual</div>
+      <p class="lead rv" style="--d:.1s">Sou designer com foco em identidade visual, formanda em Design Visual pela Universidade Positivo. Hoje estagio em design numa agência de marketing digital e busco meu próximo passo como <b>Designer Júnior</b>, em empresas e em projetos freelance. Minha missão é destacar marcas através do design.</p>
+      <div class="blocks rv" style="--d:.15s">
+        <div><h3>O que eu faço</h3><p>Identidade visual e branding, projetos editoriais, peças de marketing para redes sociais e sites em HTML e CSS.</p></div>
+        <div><h3>Como eu trabalho</h3>
+          <ol class="steps"><li>Briefing e imersão na marca</li><li>Pesquisa e conceito</li><li>Criação e apresentação</li><li>Ajustes e entrega dos arquivos</li></ol>
+        </div>
+        <div><h3>Ferramentas</h3><ul class="pills"><li>Illustrator <span class="lv">avançado</span></li><li>Photoshop <span class="lv">avançado</span></li><li>InDesign <span class="lv">intermediário</span></li><li>After Effects</li><li>Figma</li><li>HTML e CSS</li><li>Blender</li><li>SketchUp</li></ul></div>
+        <div><h3>Soft skills</h3><ul class="pills"><li>Atenção aos detalhes</li><li>Organização</li><li>Comunicação clara</li><li>Trabalho em equipe</li><li>Liderança de projetos</li><li>Foco em qualidade</li></ul></div>
+      </div>
+      <div class="tl rv">
+        <div><h4>Experiência</h4><ul>
+          <li><b>Estágio em Design</b>CG Multimídia Marketing Digital <span>· 2026 – atual</span></li>
+          <li><b>Estágio em Design e Comunicação</b>LAB Arquitetura Mágica <span>· 2024 – 2025</span></li>
+          <li><b>Arte-finalista</b>Gráfica DPM Digital <span>· jan – mai 2024</span></li>
+          <li><b>Freelancer</b>Identidade visual para marcas e pessoas <span>· 2025 – atual</span></li>
+        </ul></div>
+        <div><h4>Formação</h4><ul>
+          <li><b>Design Visual</b>Universidade Positivo <span>· 2023 – 2026</span></li>
+          <li><b>Curso de Identidade Visual</b>Pedro Primão <span>· 2025</span></li>
+          <li><b>Cursos Designer Bold e Logogrid+</b>Pedro Primão</li>
+          <li><b>Gestão de Tráfego</b>Ana Neves <span>· 2020</span></li>
+        </ul></div>
+      </div>
+      <div class="files rv" id="sobre-arquivos">
+        <a class="btn cream" href="curriculo.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Ver currículo</a>
+        <a class="btn line" href="curriculo.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v13m0 0-5-5m5 5 5-5M4 21h16"/></svg>Baixar currículo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee red" aria-hidden="true"><div class="track"><div style="display:flex"><span>Vamos criar juntos<svg><use href="#sp"/></svg></span><span>Empresas<svg><use href="#sp"/></svg></span><span>Freelance<svg><use href="#sp"/></svg></span><span>Vamos criar juntos<svg><use href="#sp"/></svg></span><span>Empresas<svg><use href="#sp"/></svg></span><span>Freelance<svg><use href="#sp"/></svg></span></div><div style="display:flex"><span>Vamos criar juntos<svg><use href="#sp"/></svg></span><span>Empresas<svg><use href="#sp"/></svg></span><span>Freelance<svg><use href="#sp"/></svg></span><span>Vamos criar juntos<svg><use href="#sp"/></svg></span><span>Empresas<svg><use href="#sp"/></svg></span><span>Freelance<svg><use href="#sp"/></svg></span></div></div></div>
+<section class="band" id="contato">
+  <span class="deco fl spin" style="width:min(320px,42vw);right:3%;top:4%;color:#9c1a1766"></span>
+  <svg class="deco spark tw" style="width:30px;right:30%;top:16%;color:#f2edd4aa"><use href="#sp"/></svg>
+  <div class="wrap">
+    <h2 class="rv">Vamos trabalhar juntos?</h2>
+    <p class="sub rv" style="--d:.1s">Estou disponível para oportunidades em empresas e para projetos freelance.</p>
+    <div class="paths">
+      <div class="path rv" style="--d:.15s">
+        <span class="who">Para empresas</span>
+        <h3>Procurando alguém para somar ao time?</h3>
+        <p>Vamos conversar sobre a vaga e como posso contribuir com a sua equipe.</p>
+        <div class="ctas"><a class="btn red" href="https://www.linkedin.com/in/djulia-delfino" target="_blank" rel="noopener">LinkedIn</a><a class="btn line" href="#contato">E-mail</a></div>
+      </div>
+      <div class="path rv" style="--d:.3s">
+        <span class="who">Para projetos freelance</span>
+        <h3>Tem uma ideia ou uma marca para tirar do papel?</h3>
+        <p>Me conte sobre o seu projeto e eu preparo uma proposta sob medida.</p>
+        <div class="ctas"><a class="btn red" href="#contato">WhatsApp Business</a></div>
+      </div>
+    </div>
+    <div class="social"><span>Me acompanhe também:</span><a href="#contato">Instagram @djuliadelfino.design</a><a href="#contato">Behance</a></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><img src="assets/logo-h-cream.png" alt="Djulia Delfino"><span>Designer de identidade visual · 2026</span></div><div class="wrap legal"><p><strong>© 2026 Djulia Delfino · Todos os direitos reservados.</strong> Os projetos, marcas, ilustrações e peças apresentados neste portfólio são trabalhos autorais, protegidos pela Lei de Direitos Autorais (Lei nº 9.610/98). As marcas de clientes pertencem aos seus titulares. Não é permitido copiar, reproduzir ou usar qualquer conteúdo sem autorização prévia.</p></div></footer>
+
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="case-t">
+  <div class="top"><span>Djulia Delfino · Portfólio</span><button class="x" type="button" id="close">←<span class="lg">&nbsp;Voltar aos projetos</span><span class="sm">&nbsp;Voltar</span></button></div>
+  <div class="hero" id="case-hero"></div>
+  <div class="body band2">
+    <div class="cat" id="case-cat" style="color:var(--ac);position:relative;font-weight:600;font-size:14px;margin-bottom:6px"></div>
+    <h2 id="case-t"></h2>
+    <dl class="meta"><div><dt>Área</dt><dd id="m-a"></dd></div><div id="m-tw"><dt>Tipo</dt><dd id="m-t"></dd></div></dl>
+    <div class="sec"><h3>Sobre o projeto</h3><p id="case-d"></p></div>
+    <div class="sec" id="sec-p"><h3>Como foi desenvolvido</h3><p id="case-p"></p></div>
+    <div class="sec" id="sec-l" hidden><h3>Veja também</h3><p><a id="case-l" target="_blank" rel="noopener" style="color:var(--ac);font-weight:700;text-decoration:underline;text-underline-offset:3px"></a></p></div>
+    <p class="zhint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Toque nas imagens para ver em tela cheia</p>
+    <div class="gal" id="case-gal"></div>
+    <p class="autoral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9.5a4 4 0 1 0 0 5"/></svg><span><strong>Projeto autoral · direitos reservados.</strong> Criação protegida pela Lei nº 9.610/98. Proibida a cópia ou reprodução sem autorização.</span></p>
+    <button class="next" type="button" id="next"><div><span>Próximo projeto</span><strong id="next-t"></strong></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+  </div>
+</div>
+
+<div class="dqv" id="dq" role="dialog" aria-modal="true" aria-label="Projeto Desfoque">
+  <div class="dq-top">
+    <a class="brand" href="#dq-inicio"><img src="dq/icone.png" alt="">desfoque</a>
+    <nav class="dq-nav" aria-label="Seções do projeto"><a href="#dq-problema">Problema</a><a href="#dq-conceito">Conceito</a><a href="#dq-marca">Marca</a><a href="#dq-jornal">Jornal</a><a href="#dq-site">Site</a><a href="#dq-redes">Redes</a><a href="#dq-validacao">Validação</a></nav>
+    <button class="dq-x" type="button" id="dq-close">← Voltar</button>
+  </div>
+
+  <section class="dq-s dq-hero" id="dq-inicio"><div class="dq-in">
+    <div>
+      <p class="dq-k">Trabalho de conclusão de curso · Design Visual · Universidade Positivo · 2026</p>
+      <h2 class="dq-logo">desfoque</h2>
+      <p class="dq-tag">Mesma cena. Outro personagem.</p>
+      <p class="dq-lead">Um jornal que inverte os papéis: o homem recebe conselhos para evitar assédio, é julgado pela roupa e não é levado a sério. Pelo estranhamento, o projeto ajuda jovens de 13 a 25 anos a enxergar a misoginia que passa despercebida.</p>
+      <ul class="dq-chips"><li>Pesquisa e estratégia</li><li>Gestão do projeto</li><li>Jornal impresso</li><li>Fotografia</li><li>Redes sociais</li><li>Site</li><li>Memorial</li></ul>
+    </div>
+    <div class="dq-cover"><img src="dq/j/p01.jpg" alt="Capa do jornal Desfoque com a manchete Quer respeito? As regras são claras"></div>
+  </div></section>
+
+  <section class="dq-s dq-red dq-stats"><div class="dq-in">
+    <div><div class="dq-n">1.568</div><p>feminicídios no Brasil em 2025, recorde da série</p><span class="dq-src">FBSP, 2026</span></div>
+    <div><div class="dq-n">87</div><p>no Paraná: uma mulher a cada quatro dias</p><span class="dq-src">SESP-PR, 2026</span></div>
+    <div><div class="dq-n">3,9 bi</div><p>visualizações em canais do YouTube com ódio e controle sobre mulheres</p><span class="dq-src">NetLab UFRJ, 2024</span></div>
+    <div><div class="dq-n">1 em 2</div><p>jovens confia em pelo menos uma voz da machosfera</p><span class="dq-src">ONU Mulheres, 2024</span></div>
+  </div></section>
+
+  <section class="dq-s dq-light" id="dq-problema"><div class="dq-in dq-two">
+    <div><h3 class="dq-h">O problema não é jurídico. <em>É cultural.</em></h3>
+      <p>A misoginia chega aos jovens como piada, autoajuda ou senso comum, em canais que eles consomem todos os dias. Uma pesquisa com 149 jovens de Curitiba e região mostrou que eles reconhecem o machismo nas redes, mas muitas vezes disfarçado de humor, e que o confronto direto gera resistência.</p></div>
+    <div><p class="dq-quote">“Desenvolver estratégias de comunicação capazes de desconstruir a desinformação midiática e os discursos misóginos entre jovens curitibanos.”</p>
+      <ol class="dq-list"><li>Compreender os aspectos socioculturais da misoginia contemporânea</li><li>Identificar os meios e formatos de mídia consumidos por jovens</li><li>Compreender como o design pode enfrentar a desinformação</li><li>Desenvolver soluções estratégicas de conscientização</li><li>Validar a eficácia das soluções com o público-alvo</li></ol></div>
+  </div>
+  <div class="dq-in"><h3 class="dq-h" style="font-size:clamp(28px,3vw,40px)!important;margin-top:56px">Da pesquisa à definição</h3>
+    <div class="dq-car" id="dq-car">
+      <figure><img src="dq/s05.jpg" alt="O design é parte do problema e da resposta: design gráfico, de informação, instrucional e digital" loading="lazy"><figcaption>Áreas do design envolvidas no projeto</figcaption></figure>
+      <figure><img src="dq/s06.jpg" alt="A machosfera não é marginal: resultados do questionário com 149 jovens" loading="lazy"><figcaption>Pesquisa de campo com 149 jovens</figcaption></figure>
+      <figure><img src="dq/s07.jpg" alt="Personas Luiza, 15 anos, e Eduardo, 19 anos" loading="lazy"><figcaption>Personas: Luiza e Eduardo</figcaption></figure>
+      <figure><img src="dq/s10.jpg" alt="Sete critérios norteadores do projeto" loading="lazy"><figcaption>Critérios norteadores</figcaption></figure>
+    </div>
+    <div class="dq-carc"><button type="button" data-car="-1" aria-label="Anterior">←</button><button type="button" data-car="1" aria-label="Próximo">→</button></div>
+  </div></section>
+
+  <section class="dq-s" id="dq-conceito"><div class="dq-in dq-two">
+    <div><p class="dq-k">Conceito</p><h3 class="dq-h"><span class="blurword">Desfocar</span> o óbvio.</h3>
+      <p>Familiaridade × estranhamento. Em vez de confrontar, o projeto parte do que o público já reconhece e introduz uma ruptura: um intervalo crítico para olhar de novo. O diafragma da câmera, que ao fechar reduz a luz e a clareza, virou o símbolo da marca, como as narrativas extremistas fazem com a percepção.</p>
+      <div class="dq-pills"><span>perda de nitidez</span><span>intervalo crítico</span><span>fricção perceptiva</span></div></div>
+    <figure class="dq-fig"><img src="dq/s09.jpg" alt="Painel do conceito Desfocar o óbvio" loading="lazy"></figure>
+  </div>
+  <div class="dq-in"><div class="dq-dd">
+    <div><h3>Descobrir</h3><ul><li>Revisão de literatura</li><li>Casos de Curitiba e PR</li><li>Questionário com 149 jovens</li><li>Entrevista com especialista</li></ul></div>
+    <div><h3>Definir</h3><ul><li>Síntese do público</li><li>Personas</li><li>Mapa de parceiros</li><li>Critérios norteadores</li></ul></div>
+    <div><h3>Desenvolver</h3><ul><li>Geração de alternativas</li><li>Marca e fotografia</li><li>Flyer, jornal e site</li><li>Redes e promocionais</li></ul></div>
+    <div><h3>Entregar</h3><ul><li>Materiais e orçamentos</li><li>Teste do flyer</li><li>Especialistas e usuários</li><li>Refinamento</li></ul></div>
+  </div></div></section>
+
+  <section class="dq-s dq-light" id="dq-marca"><div class="dq-in dq-two">
+    <div><p class="dq-k">Identidade visual</p><h3 class="dq-h">Uma marca que <em>desfoca</em>.</h3>
+      <p>O nome surgiu depois de descartar a primeira alternativa, Small Pill, que respondia ao tom do movimento e não ao nosso conceito. O símbolo do diafragma, o halftone e a distorção nos títulos criam a sensação de perda de nitidez, sem atrapalhar a leitura do texto corrido.</p>
+      <div class="dq-sw">
+        <div style="background:#212322;color:#F0EEE9">Preto<small>#212322</small></div>
+        <div style="background:#AF231C;color:#F0EEE9">Vermelho<small>#AF231C</small></div>
+        <div style="background:#CF7F00;color:#212322">Amarelo queimado<small>#CF7F00</small></div>
+        <div style="background:#F0EEE9;color:#212322">Cloud Dancer<small>#F0EEE9</small></div>
+      </div>
+      <div class="dq-type"><div><b style="font-family:Anton,sans-serif">Anton</b><span>Títulos de impacto</span></div><div><b style="font-family:Georgia,serif">Denton</b><span>Voz editorial</span></div><div><b style="font-family:'Work Sans',sans-serif">Work Sans</b><span>Leitura</span></div></div>
+    </div>
+    <div style="display:grid;gap:20px"><figure class="dq-fig"><img src="dq/s12.jpg" alt="Marca do Desfoque com paleta e tipografia" loading="lazy"></figure><figure class="dq-fig"><img src="dq/s11.jpg" alt="Geração de alternativas da marca, de Small Pill a Desfoque" loading="lazy"><figcaption>De Small Pill a Desfoque: esboços, testes de distorção e o diafragma com halftone.</figcaption></figure></div>
+  </div></section>
+
+  <section class="dq-s" id="dq-jornal"><div class="dq-in">
+    <p class="dq-k">Editorial</p><h3 class="dq-h">O jornal. <em>Folheie.</em></h3>
+    <p style="max-width:62ch">Tabloide de 25,79 × 28,79 cm, 16 páginas, diagramado no Illustrator. A forma de jornal real (notícia curta, opinião, reportagem e narrativa) carrega a inversão: cada página foi planejada com editoria, manchete e referência. Quebras e desfoques ficam só nos títulos; o texto corrido segue estável, em colunas.</p>
+    <div class="book" id="book">
+      <div class="bk-stage" id="bk-stage"><div class="book" id="bk" role="button" tabindex="0" aria-label="Jornal Desfoque: clique na metade direita para avançar e na esquerda para voltar"></div></div>
+      <div class="bk-ctl"><button type="button" id="bk-p">← Anterior</button><output id="bk-o"></output><button type="button" id="bk-n">Próxima →</button></div>
+      <div class="bk-th" id="bk-th" aria-label="Páginas do jornal"></div>
+    </div>
+    <div class="dq-mv"><div><b>Notícias curtas</b>Cotidiano invertido</div><div><b>Pausa</b>Fotografia desfocada</div><div><b>Ofensas</b>Comportamento e cultura digital</div><div><b>Não</b>Reportagem e narrativa</div><div><b>Fechamento</b>Respeito e reflexão</div></div>
+  </div></section>
+
+  <section class="dq-s dq-light"><div class="dq-in dq-two">
+    <figure class="dq-fig"><img src="dq/s13.jpg" alt="Fotografia autoral do Desfoque com rostos em movimento" loading="lazy"></figure>
+    <div><p class="dq-k">Fotografia autoral</p><h3 class="dq-h">Quem não é plenamente visto.</h3><p>Rostos em movimento, dupla exposição, desfoque e planos fechados. No jornal, as fotos são em preto e branco: a cor fica com a tipografia.</p></div>
+  </div></section>
+
+  <section class="dq-s" id="dq-site"><div class="dq-in dq-two">
+    <div><p class="dq-k">Web</p><h3 class="dq-h">De vitrine a <em>canal principal</em>.</h3>
+      <p>Com o documentário adiado, o site virou o lugar onde o jornal é lido. Wireframes no Figma, em baixa e alta fidelidade, e depois código em HTML e CSS no VS Code, com apoio de IA.</p>
+      <ul class="dq-list"><li>Leitor do jornal: folhear, zoom e arrastar</li><li>“Ler texto” e texto em 4 tamanhos</li><li>Blog por etapas, equipe e memorial em PDF</li><li>Comunidade, projeto e apoie</li></ul>
+      <a class="dq-btn" href="https://jornaldesfoque.vercel.app" target="_blank" rel="noopener">Visitar jornaldesfoque.vercel.app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="20" height="20"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+    <figure class="dq-fig"><img src="dq/site-mock.jpg" alt="Página inicial do site jornaldesfoque.vercel.app" loading="lazy"><figcaption>Página inicial do site, com o leitor do jornal e as seções do projeto.</figcaption></figure>
+  </div></section>
+
+  <section class="dq-s dq-red" id="dq-redes"><div class="dq-in dq-two">
+    <div><p class="dq-k" style="color:#F0EEE9">Redes e materiais</p><h3 class="dq-h">Além do jornal.</h3><p>Planejei e criei os posts do @jornaldesfoque: carrosséis com as matérias, posts estáticos com os dados reais e stories com enquete, quiz e caixa de perguntas para puxar conversa com o público.</p></div>
+    <div class="dq-st"><img src="dq/ig/st01.jpg" alt="Story: Já leu a edição 01?" loading="lazy"><img src="dq/ig/st05.jpg" alt="Story: 87 feminicídios no Paraná em 2025" loading="lazy"><img src="dq/ig/st09.jpg" alt="Story: Respeito é regra básica" loading="lazy"></div>
+  </div>
+  <div class="dq-in dq-ig"><div class="dq-ph"><img src="dq/ig-perfil.jpg" alt="Perfil @jornaldesfoque no Instagram" loading="lazy"></div><div class="dq-feed"><img src="dq/ig/s1.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/c1-1.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/s2.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/c2-1.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/s3.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/c3-1.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/s4.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/c4-1.jpg" alt="Post do Desfoque no Instagram" loading="lazy"><img src="dq/ig/s5.jpg" alt="Post do Desfoque no Instagram" loading="lazy"></div></div>
+  <div class="dq-in"><p style="margin:40px 0 0">Para circular fora da tela: adesivo, boné, camiseta e caneca.</p><div class="dq-promo"><img src="dq/promo015.jpg" alt="Adesivo do Desfoque" loading="lazy"><img src="dq/promo016.jpg" alt="Boné do Desfoque" loading="lazy"><img src="dq/promo017.jpg" alt="Camiseta do Desfoque" loading="lazy"><img src="dq/promo018.jpg" alt="Caneca do Desfoque" loading="lazy"></div></div>
+  </section>
+
+  <section class="dq-s dq-light" id="dq-validacao"><div class="dq-in">
+    <p class="dq-k">Validação</p><h3 class="dq-h">Testar, ouvir, <em>ajustar</em>.</h3>
+    <div class="dq-val">
+      <div><div class="dq-n">100%</div><p>compreenderam a proposta</p></div>
+      <div><div class="dq-n">87,5%</div><p>acharam interessante e provocativo</p></div>
+      <div><div class="dq-n">75%</div><p>refletiram bastante com a inversão de papéis</p></div>
+      <div><div class="dq-n">6</div><p>especialistas técnicos avaliaram o site</p></div>
+    </div>
+    <p style="max-width:66ch">Os testes mostraram que parte do público leu o jornal como humor, não como crítica. Por isso reforçamos a intenção crítica, aumentamos as letras das páginas, ajustamos a hierarquia dos textos e criamos a área de download do memorial. Os participantes pediram para ampliar o formato para outros temas, como racismo e homofobia.</p>
+  </div></section>
+
+  <section class="dq-s"><div class="dq-in">
+    <p class="dq-k">Equipe</p><h3 class="dq-h" style="font-size:clamp(34px,4vw,54px)!important">Um projeto em grupo.</h3>
+    <div class="dq-team"><span class="me">Djulia Delfino</span><span>Bruno Selhorst</span><span>Gabriel Bascheco</span><span>Samira Moreira</span><span>Victória Gonçalves</span></div>
+    <p style="opacity:.8">Orientação: Profa. Dra. Michelle Aguiar · Universidade Positivo · Curitiba, 2026</p>
+    <p style="max-width:62ch"><b>Meu papel:</b> gerenciei o projeto e fui responsável pela diagramação do jornal, pelo planejamento e criação dos posts para as redes e pelo desenvolvimento do site. O processo completo está documentado no memorial descritivo do TCC.</p>
+  </div></section>
+
+  <p class="autoral dq-autoral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9.5a4 4 0 1 0 0 5"/></svg><span><strong>Trabalho autoral de conclusão de curso · direitos reservados aos autores.</strong> Criação protegida pela Lei nº 9.610/98. Proibida a cópia ou reprodução sem autorização.</span></p>
+    <button class="next dq-next" type="button" id="dq-next" style="--nbg:#F2EDD4;--nink:#274021"><div><span>Próximo projeto</span><strong>Rio Bikinis</strong></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+</div>
+
+<script>
+{
+const P=[
+ {id:'desfoque',dq:'dq-inicio',bg:'#212322',ink:'#F0EEE9',t:'Desfoque',c:'TCC',d:'Jornal, site e redes sociais que invertem os papéis para revelar a misoginia que passa despercebida entre jovens de Curitiba. Da pesquisa ao memorial, um projeto completo.',ph:'news',tcc:['Pesquisa e estratégia','Gestão do projeto','Diagramação editorial','Fotografia','Planejamento e posts','Site em HTML e CSS']},
+ {id:'desfoque-jornal',dq:'dq-jornal',bg:'#212322',ink:'#F0EEE9',t:'Desfoque · Jornal',c:'Editorial e impresso',d:'Tabloide de 16 páginas que inverte os papéis para revelar a misoginia. Folheie as páginas.',ph:'news'},
+ {id:'desfoque-redes',dq:'dq-redes',bg:'#212322',ink:'#F0EEE9',t:'Desfoque · Redes sociais',c:'Marketing',d:'Planejamento e criação dos posts para Instagram, TikTok e YouTube, além dos materiais promocionais.',ph:'ig'},
+ {id:'desfoque-site',dq:'dq-site',bg:'#212322',ink:'#F0EEE9',t:'Desfoque · Site',c:'Web',d:'Site do jornal em HTML e CSS, com leitor para folhear, blog, memorial e comunidade.',img:'dq/site-mock.jpg'},
+ {id:'rio',bg:'#2E4A33',ink:'#F1E8D2',ac:'#E2B93B',t:'Rio Bikinis',c:'Identidade visual',tag:'Projeto fictício',d:'Identidade visual para marca de moda praia inspirada no estilo carioca.',img:'pj/rio-foto.jpg',hero:'pj/rio-ma.jpg',gal:['pj/rio-ma.jpg','pj/rio-mb.jpg','pj/rio-mc.jpg','pj/rio-md.jpg','pj/rio-tags.jpg','pj/rio-foto.jpg','pj/rio-cartao.jpg'],
+  long:'A Rio Bikinis é uma marca de moda praia que traduz a elegância natural e a vivacidade do estilo carioca. Inspirada nas paisagens, nas cores e na energia do Rio de Janeiro, nasce para celebrar a beleza e a autenticidade da mulher brasileira, unindo design e conforto.',
+  proc:'A identidade busca transmitir uma forma de viver o verão com sofisticação e leveza: o frescor, o charme e a naturalidade do Rio, para quem valoriza bem-estar e elegância descomplicada. A paleta, o logotipo e as aplicações (tags, embalagens e papelaria) seguem esse equilíbrio.'},
+ {id:'leticia',bg:'#24365C',ink:'#F3EEE6',ac:'#C8956A',t:'Letícia Santos',c:'Identidade visual',tag:'Cliente · Design de interiores',d:'Marca leve e acolhedora para designer de interiores: “É na simplicidade que o extraordinário habita.”',img:'pj/let-cartao.jpg',gal:['pj/let-ma.jpg','pj/let-mb.jpg','pj/let-mc.jpg','pj/let-md.jpg','pj/let-caixa.jpg','pj/let-ecobag.jpg','pj/let-caderno.jpg','pj/let-bloco.jpg','pj/let-estampa.jpg'],
+  long:'Identidade visual para Letícia Santos, designer de interiores. A proposta reflete sua essência simples, leve, acolhedora e autêntica, e traduz o equilíbrio entre estética e funcionalidade do seu trabalho, com sensação de refúgio e harmonia em cada detalhe.',
+  proc:'A tipografia principal expressa elegância e suavidade, com curvas delicadas e traços orgânicos; a fonte de apoio, Work Sans, garante legibilidade e coerência. O sistema inclui logotipo e variações, marca d’água, elementos visuais, estampa e aplicações em cartão de visita, caixa, caderno, bloco de notas e ecobag, alinhados à frase que inspira a designer: “É na simplicidade que o extraordinário habita.”'},
+ {id:'hakuna',bg:'#0543AA',ink:'#F3F8FF',ac:'#FF8A5C',t:'Hakuna',c:'Identidade visual',tag:'Projeto fictício · 2024',d:'Moda praia para mulheres e homens: verão, tropical e exclusiva, com o hibisco como símbolo.',img:'pj/hk-tote.jpg',gal:['pj/hk-ma.jpg','pj/hk-mb.jpg','pj/hk-mc.jpg','pj/hk-md.jpg','pj/hk-logos.jpg','pj/hk-intro.jpg','pj/hk-cores.jpg','pj/hk-tipo.jpg','pj/hk-padrao.jpg'],
+  long:'Hakuna é uma marca fictícia de moda praia, feita tanto para mulheres quanto para homens, com cortes exclusivos de roupas de praia e acessórios. O briefing veio do site Tifólio, e a identidade foi construída sobre cinco palavras: verão, viva, tropical, moderna e exclusiva.',
+  proc:'O hibisco virou o ícone da marca e acompanha o logotipo principal, as variações de cor e a logo simplificada com o H. A tipografia combina Microsoft Himalaya e Magna nos destaques com Forma DJR Micro de apoio. Ícones de praia (guarda-sol, pôr do sol, onda e folhagens) formam a padronagem, aplicada em totem e ecobag. Feito no Illustrator e no Photoshop.'},
+ {id:'meninas',bg:'#4A1D5E',ink:'#F6F0EA',ac:'#F28C28',t:'Meninas e Mulheres nas Ciências',c:'Identidade visual',tag:'Projeto acadêmico em grupo',d:'Identidade visual do projeto de extensão Meninas e Mulheres nas Ciências, da UFPR.',img:'pj/men-bottons.jpg',hero:'pj/men-ma.jpg',gal:['pj/men-logo.jpg','pj/men-simbolo.jpg','pj/men-cores.jpg','pj/men-pattern.jpg','pj/men-posneg.jpg','pj/men-cartao.jpg','pj/men-ecobag.jpg','pj/men-timbrado.jpg','pj/men-cracha.jpg','pj/men-envelope.jpg','pj/men-adesivo.jpg','pj/men-assinatura.jpg','pj/men-redes.jpg'],long:'Identidade visual criada para o Meninas e Mulheres nas Ciências, projeto de extensão da UFPR (PROEC) que incentiva meninas e mulheres a seguirem carreira científica. O trabalho inclui símbolo, logotipo, paleta, tipografia, padronagem, manual de marca completo e aplicações em papelaria, bottons, ecobag, crachá, adesivo e redes sociais.',proc:'O conceito parte da ideia de que cada tom é celebrado e cada história é um universo, formando um mosaico de saberes. O símbolo une duas formas orgânicas que se encaixam, como uma conexão entre experiências, em tons de roxo e laranja. As mesmas formas soltas viram a padronagem, que dá movimento às aplicações. Projeto acadêmico feito em grupo na disciplina Soluções em Design Visual, na Universidade Positivo.'},
+ {id:'eduarda',bg:'#D70D20',ink:'#FFF3F1',ac:'#1E1A1C',t:'Eduarda Mello',c:'Identidade visual',tag:'Cliente · Social media e designer',d:'Marca pessoal com tipografia desenhada do zero e um gato com anel orbital como símbolo.',img:'pj/edu-mb.jpg',hero:'pj/edu-ma.jpg',gal:['pj/edu-ma.jpg','pj/edu-mb.jpg','pj/edu-mc.jpg','pj/edu-md.jpg','pj/edu-col.jpg'],
+  long:'Identidade visual para Eduarda Mello, social media e designer, criada para ser autêntica, marcante e alinhada à sua personalidade criativa. A proposta combina o lúdico e o contemporâneo, com um gato com anel orbital como símbolo: curiosidade, imaginação e o universo digital em que ela atua.',
+  proc:'A tipografia é o destaque principal e foi inteiramente desenhada por mim, misturando delicadeza e ousadia. As formas suaves e os detalhes brilhantes reforçam movimento e originalidade, equilibrando mistério, modernidade e um toque místico, aplicados em cartões, bottons e ecobag.'},
+ {id:'mushroom',bg:'#F56E3D',ink:'#FFF8F2',ac:'#FFE08A',t:'Mushroom Magic',c:'Identidade visual',tag:'Marca pessoal · Design e ilustração',d:'Minha marca pessoal de design e ilustração: retrô, colorida e cheia de personagens.',img:'pj/mm-a.jpg',gal:['pj/mm-b.jpg','pj/mm-c.jpg','pj/mm-d.jpg','pj/mm-env.jpg','pj/mm-var.jpg','pj/mm-simpl.jpg','pj/mm-tipo.jpg','pj/mm-cores.jpg','pj/mm-stickers.jpg'],
+  long:'Mushroom Magic é a minha marca pessoal de design e ilustração. A proposta é retrô e divertida, com referências dos anos 70, flores sorridentes, xadrez e cores quentes, para comunicar criatividade e leveza.',
+  proc:'O logotipo usa a fonte Farout, com sombra rosa e um cogumelo ilustrado, e tem variações em seis cores e uma versão simplificada em selo. A Montserrat entra nos textos. Criei uma família de stickers (nuvem, flores, carro, patins e câmera instantânea), gráficos de apoio e uma padronagem, aplicados em adesivos redondos e bottons. Feito no Illustrator.'},
+ {id:'watama',bg:'#9E1B1B',ink:'#FFF6E8',ac:'#F2C230',t:'Watama',c:'Branding',tag:'Projeto acadêmico em dupla',d:'Marca-mãe de bebidas inspirada na cultura indígena brasileira, com submarcas de sucos, energéticos e mocktails.',img:'pj/wt-banner.jpg',gal:['pj/wt-18.jpg','pj/wt-11.jpg','pj/wt-9.jpg','pj/wt-13.jpg','pj/wt-14.jpg'],
+  long:'Watama é uma marca de sucos e águas com frutas brasileiras, como açaí, cupuaçu, graviola e cajá, que une passado e presente, natureza e internet. O nome faz referência a um ritual de crescimento indígena, uma homenagem aos povos que cuidam da terra com equilíbrio. O DNA da marca é divertido, inovador, lúdico, responsável e criativo: “Mais do que bebida, Watama é cultura.”',
+  proc:'O conceito central é a Watama como marca-mãe, que dá origem a um portfólio de bebidas: Iba Ama, de sucos; Yaman Ama, de energéticos; e Mbarete Ama, de mocktails. Todas as submarcas usam a tipografia do logotipo da Watama e o sufixo AMA, o que mantém o portfólio coeso e ligado à marca principal, sem tirar a personalidade de cada produto. O logotipo é tipográfico, sem símbolos extras, com letras que equilibram simetria e fluidez. O vermelho predominante foi inspirado nos pigmentos naturais usados pelos povos indígenas, ao lado de azul, verde, amarelo e preto. O branding se desdobra em embalagens, posts para redes sociais e sinalização. Projeto acadêmico feito em dupla.'},
+ {id:'encarte',bg:'#0B2A4A',ink:'#EAF4FF',ac:'#5EC2FF',t:'Encarte Beauty in Death',c:'Editorial e impresso',tag:'Projeto acadêmico · Design editorial',d:'Encarte de CD para o álbum Beauty in Death, da banda Chase Atlantic, diagramado no InDesign.',img:'pj/enc-mock.jpg',gal:['pj/enc-t1.jpg','pj/enc-t5.jpg','pj/enc-t7.jpg'],
+  long:'Projeto editorial de encarte para o álbum Beauty in Death, da banda Chase Atlantic: capa, páginas internas com as letras das músicas e fotografias, e contracapa com a lista de faixas, no formato quadrado do CD. Desenvolvido na disciplina de design editorial, no InDesign.'},
+ {id:'zequinha',bg:'#5A3418',ink:'#FFF3DC',ac:'#F2C14E',t:'Zequinha',c:'Jogos',tag:'Projeto acadêmico em grupo · Selecionado para o Full Design 2025',d:'Zequinha: de volta às ruas. Experiência interativa em pixel art que percorre a cultura curitibana com o personagem Zequinha.',img:'pj/zq-capa.jpg',gal:['pj/zq-s11.jpg','pj/zq-s12.jpg','pj/zq-s10.jpg','pj/g-fix-i-060.jpg','pj/g-fix-i-058.jpg','pj/g-fix-i-065.jpg','pj/g-i-071.jpg','pj/g-fix-i-066.jpg','pj/zq-s9.jpg','pj/zq-s8.jpg','pj/zq-s13.jpg','pj/zq-s16.jpg'],
+  long:'Experiência interativa digital em pixel art, no formato point and click, desenvolvida em grupo na disciplina Soluções em Design Interagir. Pela narrativa do Zequinha, figura ligada à memória afetiva de Curitiba, o usuário percorre pontos turísticos da cidade, coleta figurinhas e conhece as fases do personagem, como num álbum interativo.',
+  proc:'O briefing pedia um protótipo de alta fidelidade com foco em design de interface, para o público da geração Z conhecer as figurinhas das Balas Zequinha, lançadas no fim dos anos 1920. A ideia juntou jogo, a história do Zequinha, a busca no estilo Onde está o Wally, pontos turísticos de Curitiba e um álbum para completar, com narração do próprio Zequinha. O design system em pixel art tem paletas para cada fase das figurinhas (1928–1967, 1979–1986 e 2021), sprites do personagem, cenários, ícones e botões. O protótipo passou por testes de usabilidade com usuários e com especialistas. Organizado em três fases, o projeto conecta design de interação, narrativa e patrimônio cultural. No final, o usuário desbloqueia uma entrevista com Nilson Müller, artista responsável pela terceira geração do Zequinha. O trabalho foi selecionado para o Full Design 2025.'},
+ {id:'70sparty',bg:'#C8452B',ink:'#FFF4E2',ac:'#F2C14E',t:"70's Party",c:'Jogos',tag:'Projeto acadêmico em grupo',d:'Jogo de tabuleiro sobre os anos 70, inspirado em Monopoly e Mario Party.',img:'pj/p70-ma.jpg',gal:['pj/p70-mb.jpg','pj/p70-mc.jpg','pj/p70-md.jpg','pj/p70-capa.jpg','pj/p70-tabuleiro.jpg','pj/p70-cartas.jpg','pj/p70-logos.jpg','pj/p70-caixa.jpg'],long:'70\u2019s Party é um jogo de tabuleiro que leva os jogadores para os anos 70, com cores, diversão e referências da época. Os jogadores percorrem o tabuleiro, juntam cartas e conquistam estrelas, numa mistura de clássicos como Monopoly e Mario Party com um toque moderno. O projeto incluiu a marca da empresa fictícia Star Board Soul, o logo do jogo, personagens, cartas, tabuleiro e caixa.',proc:'O logo do jogo traz um globo de discoteca no zero do 70 e letras arredondadas com contorno, no estilo groovy da época, e a paleta usa rosa vivo, rosa pálido, verde oliva, violeta e marrom queimado. A Star Board Soul ganhou um selo vermelho e branco com a fonte Modern Antiqua. O visual foi aplicado nas cartas, no tabuleiro, na caixa e na ilustração principal. Projeto acadêmico feito em grupo na Universidade Positivo.'},
+ {id:'ecopangeia',link:'https://www.instagram.com/ecopangeia/',lt:'@ecopangeia no Instagram ↗',bg:'#0E1B2A',ink:'#F1F7EC',ac:'#3FC1D9',t:'EcoPangeia',c:'Jogos',tag:'Projeto acadêmico em grupo',d:'Jogo de tabuleiro na era da Pangeia: forme trincas de elementos e use desastres naturais para atrapalhar os rivais.',img:'pj/eco-capa.jpg',gal:['pj/eco-caixa.jpg','pj/eco-comp.jpg','pj/eco-cartas.jpg','pj/eco-setup.jpg','pj/eco-id.jpg','pj/eco-mkt.jpg','pj/eco-ideias.jpg'],long:'EcoPangeia é um jogo de tabuleiro ambientado na época em que existia um único supercontinente, banhado por um só oceano. De 2 a 6 jogadores, a partir de 14 anos, competem para formar trincas com peças elementais (gelo, água, terra, pedra, areia e plantas) e somar pontos. As Cartas de Desafio representam desastres naturais da época, como secas, gases tóxicos e supervulcões, e servem para atrapalhar os adversários. As partidas duram cerca de 15 minutos, e vence quem tiver mais pontos quando o tabuleiro estiver completo.',proc:'O jogo passou por ideias iniciais e dois playtests, com ajustes nas cartas, nas regras, no layout do tabuleiro e na dinâmica dos turnos. O tabuleiro é de PVC 3 mm, as 60 peças hexagonais de PS 1 mm e as cartas de PVC impresso 0,3 mm fosco. A identidade usa uma Pangeia em camadas de papel, tipografia pixelada e uma paleta de verdes, vermelho, marrom e azuis. O projeto também ganhou um perfil próprio no Instagram, o @ecopangeia, com estética, tom de voz e destaques padronizados.'},
+ {id:'sitepessoal',bg:'#4E5A2C',ink:'#F2EDD4',ac:'#E9B9A6',t:'Site pessoal',c:'Web',tag:'Projeto pessoal · 2025',d:'Meu primeiro site pessoal, do mapa do site e wireframes ao código em HTML e CSS.',img:'pj/ps-mock.jpg',gal:['pj/ps-home.jpg','pj/ps-serv.jpg','pj/ps-cont.jpg','pj/ps-mapa.jpg','pj/ps-wire.jpg','pj/ps-mob.jpg'],
+  long:'Site pessoal com a minha identidade visual, criado para me apresentar e mostrar meu trabalho. Tem quatro páginas: home, com quem eu sou e um pouco do que eu gosto; serviços, com identidade visual e projeto de naming; portfólio; e contato, com formulário e redes.',
+  proc:'Comecei pelo mapa do site e pelos wireframes no Illustrator, em versão para computador e para celular, e depois parti para o código em HTML e CSS. Foi o meu primeiro passo em web, antes do site do Desfoque.'},
+ {id:'textyling',bg:'#17181D',ink:'#F1F1F4',ac:'#A98BE0',t:'Textyling · Porta-joias',c:'Produto',tag:'Projeto acadêmico em grupo',d:'Porta-joias sustentável feito com resíduos têxteis, do briefing ao protótipo.',img:'pj/tx-capa.jpg',gal:['pj/tx-bolsa.jpg','pj/tx-estrela.jpg','pj/tx-aberta.jpg','pj/tx-ziper.jpg','pj/tx-produto.jpg','pj/tx-detalhe.jpg','pj/tx-retalhos.jpg','pj/tx-superficies.jpg','pj/tx-molde1.jpg','pj/tx-molde2.jpg','pj/tx-prensa.jpg'],long:'Projeto de produto da disciplina Metodologia e Práticas do Design, em parceria com a empresa LaFort. O desafio era criar um produto de valor a partir de resíduos têxteis pré-consumo. A resposta foi um porta-joias compacto e portátil para a geração Y, feito com retalhos da LaFort e do curso de moda da Universidade Positivo.',proc:'O grupo, chamado Textyling, fez pesquisa sobre moda e resíduos têxteis, entrevistas e questionário com millennials, persona, mapa de empatia, moodboard, 5W2H e análise de similares. Depois vieram as experimentações de design de superfície com os retalhos, os moldes em papel e o protótipo final: tecido matelassê perolado, estampa floral, bolsos internos, botões para brincos e anéis e um zíper com pingente de estrela. Projeto acadêmico feito em grupo na Universidade Positivo, em 2024.'},
+ {id:'cafepraca',bg:'#2F4A2B',ink:'#F3EEDF',ac:'#E8B04B',t:'Café da Praça',c:'Editorial e impresso',tag:'Estágio · CG Multimídia',d:'Convite de inauguração e cardápio de cafés para o Café da Praça, em versões impressa e digital.',img:'pj/cg-cafe-ma.jpg',gal:['pj/cg-cafe-mb.jpg','pj/cg-cafe-mc.jpg','pj/cg-convite-3.jpg','pj/cg-convite-4.jpg','pj/cg-convite-5.jpg','pj/cg-card-1.jpg','pj/cg-card-2.jpg'],long:'Peças para a inauguração do Café da Praça: convite impresso, stories para o Instagram, e-mail marketing e cardápio de cafés e bebidas quentes, nas versões impressa e digital.',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital, agência de Curitiba. O convite usa ilustrações de folhas e grãos de café, um selo carimbado com a data da inauguração e tipografia condensada em verde, creme e vermelho. O mesmo visual foi adaptado para cada formato, do convite quadrado aos stories e ao cardápio.'},
+ {id:'platao',bg:'#0B0C6B',ink:'#FFFFFF',ac:'#F4B23A',t:'Platão Imóveis',c:'Marketing',tag:'Estágio · CG Multimídia',d:'Posts e carrosséis para o Instagram da construtora e imobiliária Platão Imóveis, de setembro a dezembro de 2026.',img:'pj/pl-ma.jpg',gal:['pj/pl-mb.jpg','pj/pl-mc.jpg','pj/pl-00.jpg','pj/pl-11.jpg','pj/pl-12.jpg','pj/pl-13.jpg','pj/pl-14.jpg','pj/pl-03.jpg','pj/pl-04.jpg','pj/pl-02.jpg','pj/pl-01.jpg','pj/pl-15.jpg','pj/pl-18.jpg','pj/pl-05.jpg','pj/pl-08.jpg','pj/pl-21.jpg','pj/pl-22.jpg','pj/pl-23.jpg','pj/pl-24.jpg','pj/pl-25.jpg','pj/pl-35.jpg'],long:'Conteúdo para o Instagram da Platão Imóveis, construtora e imobiliária de São Paulo, dentro dos calendários de ações de setembro, outubro e dezembro de 2026. São posts e carrosséis sobre os imóveis da marca, dicas para quem vai comprar, financiamento, home office, datas comemorativas como Dia do Cliente, Independência, Natal e Ano Novo, e a divulgação de um sobrado na Freguesia do Ó.',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital. As peças seguem a identidade da Platão, com azul-marinho, amarelo e o símbolo da casa, e combinam fotos dos imóveis com títulos fortes e chamadas diretas. Os carrosséis contam uma história em sequência, da apresentação do imóvel aos diferenciais, localização, preço e convite para agendar visita.'},
+ {id:'albino',bg:'#0D2F74',ink:'#FFFFFF',ac:'#E89B3C',t:'Dr. José Albino',c:'Marketing',tag:'Estágio · CG Multimídia',d:'Posts, carrosséis e stories para o Instagram de um endocrinologista, de outubro a dezembro de 2026.',img:'pj/al-ma.jpg',gal:['pj/al-mb.jpg','pj/al-mc.jpg','pj/al07.jpg','pj/al06.jpg','pj/al04.jpg','pj/al05.jpg','pj/al08.jpg','pj/al13.jpg','pj/al14.jpg','pj/al15.jpg','pj/al16.jpg','pj/al17.jpg','pj/al18.jpg','pj/al00.jpg','pj/al01.jpg','pj/al02.jpg','pj/al03.jpg'],long:'Conteúdo para o Instagram do Dr. José Albino, endocrinologista, dentro dos calendários de ações de outubro, novembro e dezembro de 2026. Os temas falam de menopausa e perimenopausa, saúde óssea, composição corporal, colesterol, sono e metabolismo, além de datas como Natal e Ano Novo. Também foram criados stories interativos, como caixas de perguntas para o Pergunte ao Dr.',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital. A linha visual usa o azul da marca com detalhes em laranja, linhas tracejadas, folhas e palavras-chave em transparência ao fundo, e combina fotos e ilustrações 3D com títulos fortes. O objetivo foi deixar temas de saúde claros e acolhedores, sem perder a credibilidade médica.'},
+ {id:'oliveiras',bg:'#1F5A2A',ink:'#FFFFFF',ac:'#C5DA2A',t:'Grupo Oliveiras',c:'Marketing',tag:'Estágio · CG Multimídia',d:'Posts institucionais e comunicação interna para o Grupo Oliveiras, de setembro a dezembro de 2026.',img:'pj/ol-ma.jpg',gal:['pj/ol-mb.jpg','pj/ol-mc.jpg','pj/go05.jpg','pj/go06.jpg','pj/go04.jpg','pj/go00.jpg','pj/go07.jpg','pj/go08.jpg','pj/rh02.jpg','pj/rh00.jpg','pj/rh03.jpg','pj/rh05.jpg','pj/rh04.jpg','pj/rh06.jpg','pj/rh07.jpg','pj/rh09.jpg','pj/rh10.jpg','pj/rh08.jpg'],long:'Duas frentes para o Grupo Oliveiras, do ramo de alimentação: posts institucionais para o perfil da empresa, sobre crescimento, gestão, processos e datas como Dia do Empreendedor, Dia Mundial da Alimentação, Dia das Crianças e Dia dos Professores, e peças de comunicação interna para o RH, publicadas como status e mensagens para os colaboradores, com campanhas como Setembro Amarelo, Outubro Rosa, Novembro Azul, segurança no trabalho, Natal e encerramento do ano.',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital. As peças usam o verde-escuro e o verde-limão da marca, curvas orgânicas e muito espaço em branco, com tipografia forte nos títulos. Na comunicação interna, o tom é mais próximo e acolhedor, e cada campanha ganhou uma arte com a cor e o símbolo do tema, sempre mantendo a identidade do grupo.'},
+ {id:'muscleway',bg:'#141414',ink:'#FFFFFF',ac:'#FFE100',t:'Muscleway',c:'Marketing',tag:'Estágio · CG Multimídia',d:'Posts e carrossel para o Instagram da academia Muscleway no calendário de agosto de 2026.',img:'pj/cg-mw-ma.jpg',gal:['pj/cg-mw-mb.jpg','pj/cg-mw-treino.jpg','pj/cg-mw-pais.jpg','pj/cg-mw-saude.jpg','pj/cg-mw-estrutura.jpg','pj/cg-mw-c1.jpg','pj/cg-mw-c2.jpg','pj/cg-mw-c3.jpg','pj/cg-mw-c4.jpg','pj/cg-mw-c5.jpg'],long:'Conteúdo para o Instagram da Muscleway Fitness & Wellness: posts de treino personalizado, Dia dos Pais, saúde e estrutura da academia, e um carrossel de cinco cards sobre constância no treino.',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital, dentro do calendário de ações de agosto de 2026. As peças seguem a identidade da academia, com preto, amarelo, fotos dos ambientes e títulos fortes, e alternam cards de foto e cards de texto no carrossel.'},
+ {id:'decoreshop',bg:'#1E2A9E',ink:'#FFFFFF',ac:'#A9BCFF',t:'Decore Shop',c:'Marketing',tag:'Estágio · CG Multimídia',d:'Posts e anúncios da campanha Semana dos Pais da loja Decore Shop.',img:'pj/cg-dec-ma.jpg',gal:['pj/cg-dec-mb.jpg','pj/cg-dec-allegra.jpg','pj/cg-dec-pais.jpg','pj/cg-dec-qtd.jpg','pj/cg-decore-jantar.jpg','pj/cg-decore-office.jpg','pj/cg-dec-a1.jpg','pj/cg-dec-a2.jpg','pj/cg-dec-a3.jpg','pj/cg-dec-a4.jpg'],long:'Posts para o Instagram da Decore Shop, sobre a cadeira Allegra, Dia dos Pais, compras em quantidade, sala de jantar e linha office, e anúncios da campanha Semana dos Pais com produto, preço e chamada para compra.',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital, dentro do calendário de ações de agosto de 2026. Os anúncios usam um título em 3D, azul vibrante e ícones dos diferenciais de cada produto. Os posts de ambiente trazem fotos e chamadas curtas.'},
+ {id:'delicioli',bg:'#16492A',ink:'#FFF8E6',ac:'#F6C22D',t:'Catálogo Delicioli',c:'Editorial e impresso',tag:'Estágio · CG Multimídia',d:'Catálogo de produtos 2026 da Delicioli, com 30 páginas para a APRAS.',img:'pj/cg-cat-ma.jpg',gal:['pj/cg-cat-mb.jpg','pj/cg-cat-mc.jpg','pj/cg-cat-md.jpg','pj/cg-cat-capa.jpg'],long:'Catálogo de produtos 2026 da Delicioli, indústria de salgados e cookies congelados de Colombo, no Paraná. São 30 páginas com a história da marca, os diferenciais e as linhas Take Away, Assados, Assados Integrais, Food Service e Cookies, com fotos, peso, embalagem e modo de preparo de cada produto.',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital, como nova proposta de catálogo para a APRAS. A diagramação organiza dezenas de produtos em páginas quadradas, com aberturas fotográficas para cada linha, amarelo e verde da marca e fichas técnicas padronizadas, para o cliente encontrar rápido o que procura.'},
+ {id:'copaoli',bg:'#1F7A39',ink:'#FFFFFF',ac:'#FFD22E',t:"Maria Oliveira's · Copa 2026",c:'Editorial e impresso',tag:'Estágio · CG Multimídia',d:'Prato Premiado, Álbum da Torcida, figurinhas e bandeirinhas para a Copa do Mundo 2026.',img:'pj/cg-copa-cafe.jpg',gal:['pj/cg-copa-ma.jpg','pj/cg-copa-mb.jpg','pj/cg-copa-prato.jpg','pj/cg-copa-adesivo.jpg','pj/cg-copa-album.jpg','pj/cg-copa-figurinhas.jpg','pj/cg-copa-band1.jpg','pj/cg-copa-band2.jpg','pj/cg-copa-band3.jpg'],long:'Peças da campanha da Copa do Mundo 2026 da Maria Oliveira\u2019s: o cartaz e o adesivo de 8 x 8 cm da ação Prato Premiado, que avisa o cliente que a caixinha dele pode ter um prêmio, o Álbum da Torcida, com figurinhas dos produtos para completar, e bandeirinhas de 5 x 3 cm para os lanches da campanha (Lanche Campeão, Bolinho Camisa 10 e Craque do Sabor).',proc:'Projeto produzido durante o estágio em design na CG Multimídia Marketing Digital, como parte do planejamento estratégico da marca para a Copa. As peças usam as cores do Brasil, ícones de futebol e torcida e textos curtos e diretos, pensados para o balcão e para a embalagem.'},
+];
+const G=[
+ {c:'TCC',id:'area-tcc',d:'Trabalho de conclusão de curso: pesquisa, editorial, redes e web em um só projeto, com memorial e validação com o público.'},
+ {c:'Identidade visual',id:'area-identidade',d:'Logotipos, paletas, tipografia e todo o sistema visual que faz uma marca ser reconhecida.'},
+ {c:'Branding',id:'area-branding',d:'Marcas aplicadas no mundo real: embalagens, papelaria, sinalização e campanhas.'},
+ {c:'Produto',id:'area-produto',d:'Produtos físicos pensados do conceito ao protótipo, com pesquisa de usuário e sustentabilidade.'},
+ {c:'Editorial e impresso',id:'area-editorial',d:'Jornais, catálogos, convites, cardápios e outros impressos pensados página por página.'},
+ {c:'Marketing',id:'area-marketing',d:'Posts e campanhas para redes sociais que comunicam e vendem.'},
+ {c:'Web',id:'area-web',d:'Sites em HTML e CSS, do layout ao código.'},
+ {c:'Jogos',id:'area-jogos',d:'Experiência interativa e jogos de tabuleiro desenvolvidos em grupo na faculdade.'}];
+P.sort((a,b)=>G.findIndex(g=>g.c===a.c)-G.findIndex(g=>g.c===b.c));
+const ARW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>';
+const grid9='<div class="grid9">'+'<b></b>'.repeat(9)+'</div>';
+const mini=c=>`<img class="mini${c}" src="dq/j/${c?'p01':'p02'}.jpg" alt="">`;
+const IG=['s1','c2-1','s3','c4-1'];
+const grid9i='<div class="feed4">'+IG.map(x=>`<img src="dq/ig/${x}.jpg" alt="" loading="lazy">`).join('')+'</div>';
+const thumb=p=>p.img?`<img src="${p.img}" alt="" loading="lazy"${p.fit?` class="fit" style="background:${p.bg}"`:''}>`:
+ p.ph==='news'?`<div class="ph ph-news"><div class="wrapm">${mini('')}${mini(' leaf2')}</div></div>`:
+ p.ph==='web'?'<div class="ph ph-web"><span style="display:flex;align-items:center;gap:.2em"><img src="dq/icone.png" alt="" style="width:.8em;height:.8em">desfoque</span></div>':
+ p.ph==='ig'?`<div class="ph ph-ig">${grid9i}</div>`:
+ `<div class="ph ph-empty${p.w?' w':''}"><div><span class="fl"></span>Imagens em breve</div></div>`;
+const V=['bg','ink','ac','hf','hw','hs','ls','bf'];
+const card=(p,i)=>p.tcc?`<button class="card tcc rv" type="button" data-id="${p.id}"><div class="thumb">${thumb(p)}<span class="go">${ARW}</span></div><div class="txt"><div class="tk">Projeto em destaque · 2026</div><h3>${p.t}</h3><p>${p.d}</p><ul class="tcc-a">${p.tcc.map(a=>`<li>${a}</li>`).join('')}</ul><span class="more">Ver o projeto completo ${ARW}</span></div></button>`:`<button class="card rv" style="--d:${i*.12}s" type="button" data-id="${p.id}"><div class="thumb">${thumb(p)}<span class="go">${ARW}</span></div><div class="txt">${p.tag?`<span class="tg">${p.tag}</span>`:''}<h3>${p.t}</h3><p>${p.d}</p><span class="more">Ver projeto ${ARW}</span></div></button>`;
+document.getElementById('groups').innerHTML=G.map(g=>{const L=P.filter(p=>p.c===g.c);if(!L.length)return '';return `<section class="group" id="${g.id}"><div class="ghead rv"><div><div class="gcount">${g.c==='TCC'?'Trabalho de conclusão de curso':L.length+(L.length===1?' projeto':' projetos')}</div><h3 class="gtitle">${g.c}<span class="fl"></span></h3></div><p>${g.d}</p></div><div class="gcards${L.length===1?' one':''}">${L.map(card).join('')}</div></section>`}).join('');
+const areas=document.getElementById('areas');
+areas.innerHTML=G.filter(g=>P.some(p=>p.c===g.c)).map(g=>`<a href="#${g.id}">${g.c}${g.c==='TCC'?'':`<b>${P.filter(p=>p.c===g.c).length}</b>`}</a>`).join('');
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  areas.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+  const on=areas.querySelector('.on');if(on)areas.scrollTo({left:on.offsetLeft-areas.clientWidth/2+on.clientWidth/2,behavior:'smooth'});}),{rootMargin:'-40% 0px -55% 0px'});
+ document.querySelectorAll('.group').forEach(g=>spy.observe(g));
+}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+const h1=document.querySelector('#destaque h1'),ht=h1.textContent;h1.setAttribute('aria-label',ht);
+h1.innerHTML=[...ht].map((c,i)=>`<span class="ch" aria-hidden="true" style="--i:${i}">${c}</span>`).join('');
+const hero=document.getElementById('destaque'),stage=hero.querySelector('.stage');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;stage.style.transform=`perspective(1400px) rotateY(${x*10}deg) rotateX(${-y*8}deg)`;});
+ hero.addEventListener('pointerleave',()=>stage.style.transform='');
+}
+const box=document.getElementById('case');let last=null;
+const open=id=>{if(id==='dq')return openDQ('dq-inicio');const p=P.find(x=>x.id===id);if(!p)return;if(p.dq)return openDQ(p.dq);if(!box.contains(document.activeElement))last=document.activeElement;
+ document.getElementById('case-hero').innerHTML=thumb(p.hero?Object.assign({},p,{img:p.hero}):p);
+ document.getElementById('case-cat').textContent=p.c;const T=document.getElementById('case-t');T.textContent=p.t;T.classList.toggle('plain',/[^\x00-\x7F]/.test(p.t));
+ document.getElementById('m-a').textContent=p.c;document.getElementById('m-t').textContent=p.tag||'';document.getElementById('m-tw').hidden=!p.tag;document.getElementById('case-d').textContent=p.long||p.d;document.getElementById('case-p').textContent=p.proc||'';{const L=document.getElementById('case-l');document.getElementById('sec-l').hidden=!p.link;if(p.link){L.href=p.link;L.textContent=p.lt||p.link}}document.getElementById('sec-p').hidden=!p.proc;
+ document.getElementById('case-gal').innerHTML=p.gal?galRows(p.gal.filter(u=>u!==p.hero),p.t):'<div>Imagens do projeto em breve</div>';
+ V.forEach(k=>box.style.removeProperty('--'+k));V.filter(k=>p[k]!=null).forEach(k=>box.style.setProperty('--'+k,p[k]));const n=P[(P.indexOf(p)+1)%P.length];const nb=document.getElementById('next');nb.dataset.next=n.id;nb.style.setProperty('--nbg',n.bg);nb.style.setProperty('--nink',n.ink);document.getElementById('next-t').textContent=n.t;box.classList.remove('open');void box.offsetWidth;box.classList.add('open');box.scrollTop=0;document.body.style.overflow='hidden';document.getElementById('close').focus();};
+const close=()=>{box.classList.remove('open');document.body.style.overflow='';last&&last.focus();};
+document.getElementById('next').addEventListener('click',e=>{e.stopPropagation();open(e.currentTarget.dataset.next);});
+document.addEventListener('click',e=>{const c=e.target.closest('[data-id],[data-open]');if(c)open(c.dataset.id||c.dataset.open);});
+document.getElementById('close').addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open'))close();});
+/* Desfoque */
+const dq=document.getElementById('dq');let dqLast=null;
+const openDQ=sec=>{if(!dq.classList.contains('open'))dqLast=document.activeElement;close();dq.classList.add('open');document.body.style.overflow='hidden';
+ const t=document.getElementById(sec);dq.scrollTop=0;if(t&&sec!=='dq-inicio')requestAnimationFrame(()=>t.scrollIntoView());document.getElementById('dq-close').focus({preventScroll:true});};
+const closeDQ=()=>{dq.classList.remove('open');document.body.style.overflow='';dqLast&&dqLast.focus();};
+document.getElementById('dq-close').addEventListener('click',closeDQ);
+dq.querySelectorAll('a[href^="#dq-"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));t&&t.scrollIntoView({behavior:'smooth'});}));
+document.getElementById('dq-next').addEventListener('click',e=>{e.stopPropagation();closeDQ();open('rio');});
+{/* flipbook: mesma virada de página do site do Desfoque */
+const N=16,pages=Array.from({length:N},(_,i)=>`dq/j/p${String(i+1).padStart(2,'0')}.jpg`);
+const bk=document.getElementById('bk'),bst=document.getElementById('bk-stage'),bo=document.getElementById('bk-o'),bp=document.getElementById('bk-p'),bn=document.getElementById('bk-n'),th=document.getElementById('bk-th');
+let mode='spread',bs=0,leaves=[],pw=300,zt=null;
+const cm=()=>innerWidth>=860?'spread':'single';
+const face=(c,i)=>`<div class="face ${c}"><img src="${pages[i]}" alt="Página ${i+1} do jornal Desfoque" decoding="async"></div>`;
+const sizeBook=()=>{const sp=mode==='spread';const w=(bst.clientWidth||innerWidth-40)-(sp?24:8);const h=innerHeight-260;pw=Math.floor(Math.max(150,Math.min(w/(sp?2:1),h/1.1163,560)));bk.style.setProperty('--pw',pw+'px');bk.style.setProperty('--cols',sp?2:1);};
+const build=()=>{let h='';if(mode==='spread'){for(let k=0;k<N/2;k++)h+=`<div class="leaf">${face('front',2*k)}${2*k+1<N?face('back',2*k+1):''}</div>`}else{for(let k=0;k<N;k++)h+=`<div class="leaf">${face('front',k)}</div>`}bk.dataset.mode=mode;bk.innerHTML=h;leaves=[...bk.querySelectorAll('.leaf')];};
+const maxS=()=>mode==='spread'?leaves.length:leaves.length-1;
+const settle=()=>{const L=leaves.length;leaves.forEach((l,i)=>l.style.zIndex=i<bs?i+1:L-i);};
+const vis=()=>{const L=leaves.length;return mode==='spread'?(bs===0?[0]:bs===L?[N-1]:[2*bs-1,2*bs]):[bs];};
+const apply=ai=>{const L=leaves.length;leaves.forEach((l,i)=>l.classList.toggle('flipped',i<bs));settle();
+ if(ai!=null&&leaves[ai]){leaves[ai].style.zIndex=100;clearTimeout(zt);zt=setTimeout(settle,950);}
+ let sh=0;if(mode==='spread'){if(bs===0)sh=-pw/2;else if(bs===L)sh=pw/2;}bk.style.setProperty('--shift',sh+'px');
+ bo.textContent=mode==='spread'?(bs===0?'Capa':bs===L?'Contracapa':`Páginas ${2*bs} e ${2*bs+1} de ${N}`):(bs===0?'Capa':`Página ${bs+1} de ${N}`);
+ bp.disabled=bs<=0;bn.disabled=bs>=maxS();const v=vis();th.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',v.includes(i)));};
+const next=()=>{if(bs<maxS()){bs++;apply(bs-1);}};const prev=()=>{if(bs>0){bs--;apply(bs);}};
+const init=()=>{const cur=vis()[0]||0;mode=cm();sizeBook();build();bs=mode==='spread'?Math.floor((cur+1)/2):cur;bk.style.transition='none';apply();requestAnimationFrame(()=>requestAnimationFrame(()=>bk.style.transition=''));};
+th.innerHTML=pages.map((p,i)=>`<button type="button" aria-label="Ir para a página ${i+1}"><img src="${p}" alt="" loading="lazy"></button>`).join('');
+th.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=[...th.children].indexOf(b);const t=mode==='spread'?Math.floor((i+1)/2):i;if(t===bs)return;const fw=t>bs;while(bs!==t){fw?bs++:bs--;}apply(fw?bs-1:bs);});
+bp.addEventListener('click',prev);bn.addEventListener('click',next);
+bk.addEventListener('click',e=>{const r=bk.getBoundingClientRect();(e.clientX>r.left+r.width/2)?next():prev();});
+document.getElementById('book').addEventListener('mousedown',e=>{if(e.detail>1)e.preventDefault()});
+bk.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();next();}});
+let tx0=null;bk.addEventListener('touchstart',e=>{tx0=e.touches[0].clientX},{passive:true});bk.addEventListener('touchend',e=>{if(tx0==null)return;const d=e.changedTouches[0].clientX-tx0;if(Math.abs(d)>40){d<0?next():prev();}tx0=null;});
+let rt=0;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(init,150);});
+new MutationObserver(()=>{if(dq.classList.contains('open'))init();}).observe(dq,{attributes:true,attributeFilter:['class']});
+document.addEventListener('keydown',e=>{if(!dq.classList.contains('open'))return;if(e.key==='Escape')closeDQ();if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev();});
+}
+const car=document.getElementById('dq-car');document.querySelectorAll('[data-car]').forEach(b=>b.addEventListener('click',()=>car.scrollBy({left:+b.dataset.car*car.clientWidth*.8,behavior:'smooth'})));
+/* Ajustes */
+const root=document.documentElement,DEF={tema:'claro',fx:'on',size:'m'};
+let st={...DEF};try{st={...DEF,...JSON.parse(localStorage.getItem('dj-ajustes')||'{}')}}catch(e){}
+const apply=()=>{root.dataset.tema=st.tema;root.dataset.fx=st.fx;root.dataset.size=st.size;
+ document.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st[g.dataset.k])));
+ try{localStorage.setItem('dj-ajustes',JSON.stringify(st))}catch(e){}};
+document.querySelectorAll('.seg').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st[g.dataset.k]=b.dataset.v;apply();}));
+document.getElementById('cfg-r').addEventListener('click',()=>{st={...DEF};apply();});
+const cb=document.getElementById('cfg-b'),cp=document.getElementById('cfg-p');
+const tog=o=>{cp.hidden=!o;cb.setAttribute('aria-expanded',o);};
+cb.addEventListener('click',e=>{e.stopPropagation();tog(cp.hidden);});
+document.addEventListener('click',e=>{if(!cp.hidden&&!e.target.closest('.cfg'))tog(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!cp.hidden){tog(false);cb.focus();}});
+apply();
+
+}
+</script>
+<script>
+(function(){var n=document.querySelector('body>nav'),b=document.getElementById('mb');if(!n||!b)return;
+function t(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')}
+b.addEventListener('click',function(e){e.stopPropagation();t(!n.classList.contains('open'))});
+n.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){t(false)})});
+document.addEventListener('click',function(e){if(!n.contains(e.target))t(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')t(false)});
+matchMedia('(min-width:701px)').addEventListener('change',function(m){if(m.matches)t(false)});})();
+</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visualizar imagem" hidden>
+  <div class="lb-bar"><span id="lb-c">1 / 1</span><div style="display:flex;gap:8px"><button class="lb-b" id="lb-z" type="button" aria-label="Ampliar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></button><button class="lb-b" id="lb-x" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
+  <div class="lb-stage" id="lb-s"><button class="lb-b lb-nav lb-prev" id="lb-p" type="button" aria-label="Imagem anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><img class="lb-img" id="lb-i" alt=""><button class="lb-b lb-nav lb-next" id="lb-n" type="button" aria-label="Próxima imagem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button><span class="lb-hint">Arraste para o lado · toque duas vezes para ampliar</span></div>
+  <div class="lb-dots" id="lb-d"></div>
+</div>
+<script>
+(function(){
+const lb=document.getElementById('lb'),im=document.getElementById('lb-i'),cnt=document.getElementById('lb-c'),dots=document.getElementById('lb-d'),st=document.getElementById('lb-s');
+let list=[],i=0,sc=1,tx=0,ty=0,last=null;
+const ok=e=>e&&e.tagName==='IMG'&&e.closest('.case,#dq')&&!e.closest('.book,#book,.top,.dq-top,.dq-nav,.dq-logo,.bk-th,.av,.lb,button,a')&&(e.naturalWidth||e.width)>=300;
+function mark(root){(root||document).querySelectorAll('.case img,#dq img').forEach(e=>{if(e.dataset.zm)return;const f=()=>{if(ok(e)){e.classList.add('zoomable');e.dataset.zm=1}};e.complete?f():e.addEventListener('load',f,{once:true})})}
+function group(e){const g=e.closest('.gal')||e.closest('section')||e.closest('.case,#dq');return [...g.querySelectorAll('img')].filter(ok)}
+function apply(){im.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`}
+function reset(){sc=1;tx=0;ty=0;apply()}
+function show(n){i=(n+list.length)%list.length;reset();im.style.opacity=0;const e=list[i];im.onload=()=>{const k=1.35;im.style.maxWidth=`min(${matchMedia('(max-width:700px)').matches?100:94}vw,${Math.round(im.naturalWidth*k)}px)`;im.style.maxHeight=`min(calc(100dvh - 150px),${Math.round(im.naturalHeight*k)}px)`;im.style.opacity=1};im.src=e.currentSrc||e.src;im.alt=e.alt||'';cnt.textContent=(i+1)+' / '+list.length;dots.innerHTML=list.length>1&&list.length<=24?list.map((_,k)=>'<i'+(k===i?' class="on"':'')+'></i>').join(''):'';const pn=list.length>1;document.getElementById('lb-p').style.visibility=document.getElementById('lb-n').style.visibility=pn?'':'hidden'}
+function open(e){list=group(e);if(!list.length)list=[e];last=document.activeElement;lb.hidden=false;lb.classList.add('on');show(list.indexOf(e));document.getElementById('lb-x').focus()}
+function close(){lb.classList.remove('on');lb.hidden=true;im.src='';last&&last.focus&&last.focus()}
+document.addEventListener('click',ev=>{const e=ev.target;if(e.tagName==='IMG'&&e.classList.contains('zoomable')&&!lb.contains(e)){ev.preventDefault();ev.stopPropagation();open(e)}},true);
+document.getElementById('lb-x').onclick=close;
+document.getElementById('lb-p').onclick=()=>show(i-1);
+document.getElementById('lb-n').onclick=()=>show(i+1);
+document.getElementById('lb-z').onclick=()=>{sc>1?reset():(sc=2.2,apply())};
+st.addEventListener('click',ev=>{if(ev.target===st)close()});
+document.addEventListener('keydown',ev=>{if(lb.hidden)return;if(ev.key==='Escape'){ev.stopPropagation();close()}else if(ev.key==='ArrowRight')show(i+1);else if(ev.key==='ArrowLeft')show(i-1)},true);
+im.addEventListener('dblclick',ev=>{if(sc>1)reset();else{const r=im.getBoundingClientRect();sc=2.4;tx=(r.left+r.width/2-ev.clientX)*1.4;ty=(r.top+r.height/2-ev.clientY)*1.4;apply()}});
+// touch: swipe, pan, pinch, double tap
+let t0=null,d0=0,s0=1,p0={x:0,y:0},o0={x:0,y:0},lastTap=0,moved=false;
+const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+st.addEventListener('touchstart',ev=>{im.classList.add('drag');moved=false;if(ev.touches.length===2){d0=dist(ev.touches);s0=sc}else{t0={x:ev.touches[0].clientX,y:ev.touches[0].clientY};o0={x:tx,y:ty}}},{passive:true});
+st.addEventListener('touchmove',ev=>{ev.preventDefault();moved=true;if(ev.touches.length===2&&d0){sc=Math.min(5,Math.max(1,s0*dist(ev.touches)/d0));if(sc===1){tx=ty=0}apply()}else if(t0){const dx=ev.touches[0].clientX-t0.x,dy=ev.touches[0].clientY-t0.y;if(sc>1){tx=o0.x+dx;ty=o0.y+dy}else{tx=dx;ty=0}apply()}},{passive:false});
+st.addEventListener('touchend',ev=>{im.classList.remove('drag');if(ev.touches.length)return;d0=0;if(sc<=1.02){const dx=tx;reset();if(Math.abs(dx)>60&&list.length>1){show(dx<0?i+1:i-1)}else if(!moved){const now=Date.now();if(now-lastTap<300){const t=ev.changedTouches[0],r=im.getBoundingClientRect();sc=2.4;tx=(r.left+r.width/2-t.clientX)*1.4;ty=(r.top+r.height/2-t.clientY)*1.4;apply();lastTap=0}else lastTap=now}}else if(!moved){const now=Date.now();if(now-lastTap<300){reset();lastTap=0}else lastTap=now}t0=null});
+let mq=0;new MutationObserver(()=>{if(mq)return;mq=requestAnimationFrame(()=>{mq=0;mark()})}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+mark();
+})();
+</script>
+<script>
+(function(){
+ const io='IntersectionObserver' in window?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const t=e.target;const go=()=>t.classList.add('in');t.complete?go():t.addEventListener('load',go,{once:true});setTimeout(go,1500);io.unobserve(t)}})},{rootMargin:'0px 0px -6% 0px',threshold:.08}):null;
+ function arm(){document.querySelectorAll('.gal img:not(.img-rv)').forEach((im,k)=>{im.classList.add('img-rv');im.style.transitionDelay=(k%3)*90+'ms';io?io.observe(im):im.classList.add('in')})}
+ let q=0;new MutationObserver(()=>{if(q)return;q=requestAnimationFrame(()=>{q=0;arm()})}).observe(document.body,{childList:true,subtree:true});arm();
+})();
+</script>
+</body>
+</html>
