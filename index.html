@@ -57,7 +57,7 @@ body>nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 #destaque .script{font-family:var(--script);font-size:clamp(34px,4.4vw,56px);line-height:1;margin:4px 0 22px;color:#fff6d8}
 #destaque p{max-width:46ch;margin:0 0 22px;font-size:17px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;padding:0;list-style:none}
-.tags li{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1.5px solid #f2edd480}
+.tags li{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:2px solid #f2edd480}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .ph-note{font-size:13px;opacity:.75;margin-top:18px}
 
@@ -100,11 +100,11 @@ body>nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 
 /* PROJETOS */
 #projetos{background:var(--cream)}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:32px}
+.head{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:32px}
 .head h2{font-family:var(--display);font-size:clamp(44px,6vw,80px);color:var(--green)}
-.head p{max-width:44ch;margin:0;color:#3d4a36}
+.head p{max-width:60ch;margin:0;color:#3d4a36}
 .filters{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-bottom:24px;scrollbar-width:thin}
-.chip{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--green);background:transparent;color:var(--green);font:600 14px var(--body);cursor:pointer}
+.chip{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--green);background:transparent;color:var(--green);font:600 14px var(--body);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--green);color:var(--cream)}
 .chip span{opacity:.6;margin-left:6px;font-weight:500}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(16px,2vw,28px)}
@@ -273,7 +273,7 @@ footer img{height:23px;width:auto}
 
 /* AJUSTES */
 .cfg{position:relative}
-.cfg-b{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--green);color:var(--green);font:600 14px var(--body)}
+.cfg-b{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--green);color:var(--green);font:600 14px var(--body)}
 .cfg-b svg{width:18px;height:18px}
 .cfg-b:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .cfg-p{position:absolute;right:0;top:calc(100% + 10px);width:min(330px,calc(100vw - 24px));background:var(--paper);color:var(--ink);border-radius:18px;padding:18px;box-shadow:0 24px 60px -20px #0006;border:1px solid #27402122;display:grid;gap:16px;z-index:30}
@@ -585,7 +585,7 @@ footer img{height:23px;width:auto}
 
 
 /* menu celular */
-.mb{all:unset;display:none;box-sizing:border-box;cursor:pointer;width:44px;height:44px;border-radius:999px;border:1.5px solid var(--green);position:relative;flex:none}
+.mb{all:unset;display:none;box-sizing:border-box;cursor:pointer;width:44px;height:44px;border-radius:999px;border:2px solid var(--green);position:relative;flex:none}
 .mb i{position:absolute;left:12px;right:12px;height:2px;border-radius:2px;background:var(--green);transition:transform .3s,opacity .2s,top .3s}
 .mb i:nth-child(1){top:15px}.mb i:nth-child(2){top:20.5px}.mb i:nth-child(3){top:26px}
 .mb[aria-expanded=true] i:nth-child(1){top:20.5px;transform:rotate(45deg)}
@@ -729,7 +729,7 @@ footer .legal p{margin:0;font-size:12px;line-height:1.6;opacity:.75;max-width:90
 @media(hover:none),(max-width:700px){.zhint .zd{display:none}.zhint .zm{display:inline}}
 @media(max-width:520px){.case .top .ttl{font-size:11px;white-space:normal;line-height:1.2}.case .top{gap:8px!important}}
 .dq-top .dq-nx{order:5;margin-left:auto}
-.lang{display:inline-flex;gap:2px;padding:3px;border:1.5px solid var(--green);border-radius:999px;margin-left:auto}
+.lang{display:inline-flex;gap:2px;padding:3px;border:2px solid var(--green);border-radius:999px;margin-left:auto}
 .lang button{all:unset;box-sizing:border-box;cursor:pointer;min-height:32px;min-width:38px;padding:0 9px;border-radius:999px;font:700 12.5px var(--body);letter-spacing:.06em;color:var(--green);text-align:center;display:inline-flex;align-items:center;justify-content:center}
 .lang button[aria-pressed=true]{background:var(--green);color:var(--cream)}
 .lang button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
@@ -1070,7 +1070,7 @@ const P=[
  {id:'leticia',bg:'#24365C',ink:'#F3EEE6',ac:'#C8956A',t:'Letícia Santos',c:'Identidade visual',tag:'Cliente · Design de interiores',d:'Marca leve e acolhedora para designer de interiores: “É na simplicidade que o extraordinário habita.”',img:'pj/let-cartao.jpg',gal:['pj/let-ma.jpg','pj/let-mb.jpg','pj/let-mc.jpg','pj/let-md.jpg','pj/let-caixa.jpg','pj/let-ecobag.jpg','pj/let-caderno.jpg','pj/let-bloco.jpg','pj/let-estampa.jpg'],
   long:'Identidade visual para Letícia Santos, designer de interiores. A proposta reflete sua essência simples, leve, acolhedora e autêntica, e traduz o equilíbrio entre estética e funcionalidade do seu trabalho, com sensação de refúgio e harmonia em cada detalhe.',
   proc:'A tipografia principal expressa elegância e suavidade, com curvas delicadas e traços orgânicos; a fonte de apoio, Work Sans, garante legibilidade e coerência. O sistema inclui logotipo e variações, marca d’água, elementos visuais, estampa e aplicações em cartão de visita, caixa, caderno, bloco de notas e ecobag, alinhados à frase que inspira a designer: “É na simplicidade que o extraordinário habita.”'},
- {id:'hakuna',bg:'#0543AA',ink:'#F3F8FF',ac:'#FF8A5C',t:'Hakuna',c:'Identidade visual',tag:'Projeto fictício · 2024',d:'Moda praia para mulheres e homens: verão, tropical e exclusiva, com o hibisco como símbolo.',img:'pj/hk-tote.jpg',gal:['pj/hk-ma.jpg','pj/hk-mb.jpg','pj/hk-mc.jpg','pj/hk-md.jpg','pj/hk-logos.jpg','pj/hk-intro.jpg','pj/hk-cores.jpg','pj/hk-tipo.jpg','pj/hk-padrao.jpg'],
+ {id:'hakuna',bg:'#0543AA',ink:'#F3F8FF',ac:'#FF8A5C',t:'Hakuna',c:'Identidade visual',tag:'Projeto fictício · 2024',d:'Moda praia para mulheres e homens: verão, tropical e exclusiva, com o hibisco como símbolo.',img:'pj/hk-mb.jpg',gal:['pj/hk-ma.jpg','pj/hk-tote.jpg','pj/hk-mc.jpg','pj/hk-md.jpg','pj/hk-logos.jpg','pj/hk-intro.jpg','pj/hk-cores.jpg','pj/hk-tipo.jpg','pj/hk-padrao.jpg'],
   long:'Hakuna é uma marca fictícia de moda praia, feita tanto para mulheres quanto para homens, com cortes exclusivos de roupas de praia e acessórios. O briefing veio do site Tifólio, e a identidade foi construída sobre cinco palavras: verão, viva, tropical, moderna e exclusiva.',
   proc:'O hibisco virou o ícone da marca e acompanha o logotipo principal, as variações de cor e a logo simplificada com o H. A tipografia combina Microsoft Himalaya e Magna nos destaques com Forma DJR Micro de apoio. Ícones de praia (guarda-sol, pôr do sol, onda e folhagens) formam a padronagem, aplicada em totem e ecobag. Feito no Illustrator e no Photoshop.'},
  {id:'meninas',bg:'#4A1D5E',ink:'#F6F0EA',ac:'#F28C28',t:'Meninas e Mulheres nas Ciências',c:'Identidade visual',tag:'Projeto acadêmico em grupo',d:'Identidade visual do projeto de extensão Meninas e Mulheres nas Ciências, da UFPR.',img:'pj/men-bottons.jpg',hero:'pj/men-ma.jpg',gal:['pj/men-logo.jpg','pj/men-simbolo.jpg','pj/men-cores.jpg','pj/men-pattern.jpg','pj/men-posneg.jpg','pj/men-cartao.jpg','pj/men-sacola.jpg','pj/men-timbrado.jpg','pj/men-cracha.jpg','pj/men-envelope.jpg','pj/men-adesivo.jpg','pj/men-assinatura.jpg','pj/men-redes.jpg'],long:'Identidade visual criada para o Meninas e Mulheres nas Ciências, projeto de extensão da UFPR (PROEC) que incentiva meninas e mulheres a seguirem carreira científica. O trabalho inclui símbolo, logotipo, paleta, tipografia, padronagem, manual de marca completo e aplicações em papelaria, bottons, ecobag, crachá, adesivo e redes sociais.',proc:'O conceito parte da ideia de que cada tom é celebrado e cada história é um universo, formando um mosaico de saberes. O símbolo une duas formas orgânicas que se encaixam, como uma conexão entre experiências, em tons de roxo e laranja. As mesmas formas soltas viram a padronagem, que dá movimento às aplicações. Projeto acadêmico feito em grupo na disciplina Soluções em Design Visual, na Universidade Positivo.'},
