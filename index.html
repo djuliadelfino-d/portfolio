@@ -1304,7 +1304,7 @@ const doEl=el=>{for(const a of ATTR){if(!el.hasAttribute(a))continue;const k='i1
  else if(el.dataset[k]!==undefined&&el.getAttribute(a)===el.dataset[k+'En']){el.setAttribute(a,el.dataset[k]);}}};
 const walk=root=>{if(root.nodeType===3)return doText(root);if(root.nodeType!==1)return;doEl(root);root.querySelectorAll('*').forEach(doEl);const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())doText(n)};
 const T0=document.title;
-const setLang=l=>{lang=l;busy=true;document.documentElement.lang=l==='en'?'en':'pt-BR';walk(document.body);document.title=l==='en'?(EN[T0]||T0):T0;busy=false;
+const setLang=l=>{lang=l;busy=true;document.documentElement.lang=l==='en'?'en':'pt-BR';walk(document.body);document.title=l==='en'?(EN[T0]||T0):T0;document.querySelectorAll('a[href^="curriculo."],a[data-pthref]').forEach(a=>{if(!a.dataset.pthref)a.dataset.pthref=a.getAttribute('href');a.setAttribute('href',l==='en'?'resume-en.pdf':a.dataset.pthref)});busy=false;
  document.querySelectorAll('#lang button,[data-k=lang] button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.l||b.dataset.v)===l));
  try{localStorage.setItem('dj-lang',l)}catch(e){}};
 new MutationObserver(ms=>{if(busy||lang!=='en')return;busy=true;for(const m of ms){if(m.type==='characterData')doText(m.target);else if(m.type==='attributes')doEl(m.target);else m.addedNodes.forEach(walk)}busy=false}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR});
