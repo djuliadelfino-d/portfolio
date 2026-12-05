@@ -741,9 +741,9 @@ footer .legal p{margin:0;font-size:12px;line-height:1.6;opacity:.75;max-width:90
 .ar-b svg{width:20px;height:20px}.ar-b.l{left:6px}.ar-b.r{right:6px;animation:nud 1.6s ease-in-out 3}
 .ar-b[hidden]{display:none}
 @keyframes nud{0%,100%{transform:translateY(-50%)}50%{transform:translate(4px,-50%)}}
-.areas-w.fr .areas{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 70px),transparent)}
-.areas-w.fl .areas{-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px);mask-image:linear-gradient(90deg,transparent,#000 70px)}
-.areas-w.fl.fr .areas{-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
+.areas-w.cr .areas{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 70px),transparent)}
+.areas-w.cl .areas{-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px);mask-image:linear-gradient(90deg,transparent,#000 70px)}
+.areas-w.cl.cr .areas{-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 70px),transparent)}
 [data-tema=escuro] .ar-b{background:#E8E2C8;color:#12170e}
 @media(prefers-reduced-motion:reduce){.ar-b.r{animation:none}}
 @media(max-width:600px){.cfg-p{position:fixed;left:12px;right:12px;top:64px;width:auto;max-height:calc(100svh - 80px);overflow:auto}}
@@ -1326,7 +1326,7 @@ if(l==='en')setLang('en');})();
 </script>
 <script>
 (()=>{const w=document.getElementById('areas-w'),a=document.getElementById('areas'),l=document.getElementById('ar-l'),r=document.getElementById('ar-r');
-const up=()=>{const max=a.scrollWidth-a.clientWidth;const cl=max>4&&a.scrollLeft>4,cr=max>4&&a.scrollLeft<max-4;l.hidden=!cl;r.hidden=!cr;w.classList.toggle('fl',cl);w.classList.toggle('fr',cr);};
+const up=()=>{const max=a.scrollWidth-a.clientWidth;const cl=max>4&&a.scrollLeft>4,cr=max>4&&a.scrollLeft<max-4;l.hidden=!cl;r.hidden=!cr;w.classList.toggle('cl',cl);w.classList.toggle('cr',cr);};
 a.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);
 l.onclick=()=>a.scrollBy({left:-a.clientWidth*.7,behavior:'smooth'});r.onclick=()=>a.scrollBy({left:a.clientWidth*.7,behavior:'smooth'});
 setTimeout(up,300);up();})();
